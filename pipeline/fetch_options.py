@@ -158,6 +158,17 @@ def most_active(chains, exp_list):
     return best
 
 
+# Displayed-contract price band.  Shared by the cross-ticker leaderboard and the per-stock
+# lists so the two can never disagree.
+#   floor  $0.20 -- user request; a $0.01 strike ties a $1,344 one on a contract count while
+#                   representing almost no money
+#   ceiling $5.00 -- user request 2026-11-28: "filter to only show contracts that are under $5.00"
+#                   This also removes the deep-ITM synthetic-stock contracts ($100-$400) that a
+#                   notional ranking would otherwise pull to the top.
+MIN_PRICE_CONST = 0.20
+MAX_PRICE_CONST = 5.00
+
+
 def build_side(chains, exp_list, side_idx, top_n):
     """Top strikes by open interest, aggregated across the considered expiries.
 
@@ -175,12 +186,27 @@ def build_side(chains, exp_list, side_idx, top_n):
             a["oi"] += oi
             a["parts"][e] = int(a["parts"].get(e, 0) + oi)
             a["rows"][e] = r
-    ranked = sorted(agg.items(), key=lambda kv: -kv[1]["oi"])[:top_n]
+    # Rank the FULL strike set by OI, price each candidate, apply the price band, THEN cut to
+    # top_n.  Cutting first and filtering after would empty these lists: on NVDA and TSLA most
+    # of the top-10-by-OI strikes cost more than $5.  (User, 2026-11-28: "yes" to applying the
+    # same $5 cap the leaderboard uses to the per-stock lists.)
+    #
+    # Rows whose book never quoted stay IN.  Their price is unknown, not out of band, and this
+    # list is the only place those strikes appear -- the UI renders them as an em dash.  Only
+    # verifiably-priced rows outside the band are removed.
+    band_lo, band_hi = MIN_PRICE_CONST, MAX_PRICE_CONST
+    ranked = sorted(agg.items(), key=lambda kv: -kv[1]["oi"])
     out = []
+    dropped_over = 0
     for st, a in ranked:
         dom = max(a["parts"], key=lambda e: a["parts"][e])
         r = a["rows"][dom]
         price, basis = price_of(r)
+        if price is not None and not (band_lo <= price <= band_hi):
+            dropped_over += 1
+            continue
+        if len(out) >= top_n:
+            break
         exp_dte = dict(exp_list)[dom]
         out.append({
             "strike": st,
@@ -377,8 +403,8 @@ def main() -> int:
     # Ranked on INDIVIDUAL contracts, not per-strike sums: an "option" is a specific
     # ticker+expiry+strike+side, and mixing expiries would invent instruments.
     TOP_N = 100
-    MIN_PRICE = 0.20
-    MAX_PRICE = 5.00      # user, 2026-11-28: "filter to only show contracts that are under $5.00"
+    MIN_PRICE = MIN_PRICE_CONST
+    MAX_PRICE = MAX_PRICE_CONST
 
     def _topN(side: str, n: int = TOP_N):
         # funds are excluded so this ranks bets on real companies (SPY/QQQ kept by request)

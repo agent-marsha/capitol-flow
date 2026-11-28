@@ -378,6 +378,7 @@ def main() -> int:
     # ticker+expiry+strike+side, and mixing expiries would invent instruments.
     TOP_N = 100
     MIN_PRICE = 0.20
+    MAX_PRICE = 5.00      # user, 2026-11-28: "filter to only show contracts that are under $5.00"
 
     def _topN(side: str, n: int = TOP_N):
         # funds are excluded so this ranks bets on real companies (SPY/QQQ kept by request)
@@ -388,7 +389,7 @@ def main() -> int:
                 if r["type"] == side
                 and not is_fund(r["ticker"])
                 and r.get("price") is not None
-                and r["price"] >= MIN_PRICE]
+                and MIN_PRICE <= r["price"] <= MAX_PRICE]
         # WEIGHT BY CONTRACT VALUE (user, 2026-11-27): "the volume is high however the contract
         # value is low ... lets add a weight for contract value so that we are actually
         # evaluating the amount of money is at risk not just a contract count".
@@ -411,6 +412,9 @@ def main() -> int:
     dropped_cheap = sum(1 for r in ledger
                         if not is_fund(r["ticker"])
                         and (r.get("price") is None or r["price"] < MIN_PRICE))
+    dropped_rich = sum(1 for r in ledger
+                       if not is_fund(r["ticker"])
+                       and r.get("price") is not None and r["price"] > MAX_PRICE)
     # Per-ticker NOTIONAL totals, accumulated from the ledger so they use the same price the
     # leaderboard does instead of a second, divergent quote rule.  Feeds the OI board so it can
     # rank by money rather than contract count (user request, 2026-11-27).
@@ -437,6 +441,8 @@ def main() -> int:
         "n": TOP_N,
         "min_dte": 30,
         "min_price": MIN_PRICE,
+        "max_price": MAX_PRICE,
+        "dropped_over_max_price": dropped_rich,
         "expirations": n_exp,
         "universe": len(out),
         "contracts_scanned": len(ledger),

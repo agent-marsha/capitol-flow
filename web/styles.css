@@ -868,3 +868,38 @@ section[id] { scroll-margin-top: 64px; }
    looked like it came from `recent_date`. Dropped first on narrow screens. */
 .uv-dt { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (max-width: 760px) { .uv-dt { display: none; } }
+
+/* Screener row links (TradingView chart + Robinhood stock page): plain .opt-link text, no chips.
+   Full names on wide screens, TV / RH on phones so the dense table stays scannable. */
+.uv-table td.uv-lk { white-space: nowrap; text-align: right; }
+.uv-table .opt-link { margin-left: 0; }
+.uv-table .opt-link + .opt-link { margin-left: 12px; }
+.uv-table .lk-s { display: none; }
+@media (max-width: 640px) {
+  .uv-table .lk-l { display: none; }
+  .uv-table .lk-s { display: inline; }
+  .uv-table .opt-link + .opt-link { margin-left: 10px; }
+}
+
+/* ---------- stock page: volume chart (#uv-stock) — only for screener names with prices ---------- */
+@media (min-width: 1100px) {
+  .d-cols.d-cols-uv { grid-template-areas: "trades news" "opt news" "uvs news" "oih news"; grid-template-rows: auto auto auto 1fr; }
+  .d-cols > .uvs { grid-area: uvs; }
+}
+.uvs-read { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 10px; }
+.uvs-read b { color: var(--ink); font-weight: 800; font-variant-numeric: tabular-nums; }
+.uvs-legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 10px; }
+.uvs-sw { display: inline-block; width: 8px; height: 12px; vertical-align: middle; margin-right: 6px; background: var(--muted); opacity: .55; border-radius: 2px 2px 0 0; }
+.uvs-sw.f { background: var(--ink); opacity: 1; margin-right: 3px; }
+.uvs-sw.ln { width: 18px; height: 0; border-top: 2px solid var(--ink-2); background: none; opacity: 1; border-radius: 0; }
+.uvs-tri { font-size: 9px; margin-right: 6px; color: var(--ink); }
+.uvs-plot { position: relative; height: 160px; border-bottom: 1px solid var(--line-2); max-width: 100%; }
+@media (max-width: 480px) { .uvs-plot { height: 128px; } }
+.uvs-svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.uvs-bar { fill: var(--muted); fill-opacity: .55; }
+.uvs-bar.f { fill: var(--ink); fill-opacity: 1; }
+.uvs-halo { fill: none; stroke: var(--bg); stroke-width: 5; stroke-linejoin: round; }
+.uvs-avg { fill: none; stroke: var(--ink-2); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.uvs-hit { fill: transparent; }
+.uvs-hit:hover { fill: rgba(255, 255, 255, .06); }
+.uvs-mk { position: absolute; transform: translate(-50%, -115%); font-size: 9px; line-height: 1; font-style: normal; color: var(--ink); pointer-events: none; }

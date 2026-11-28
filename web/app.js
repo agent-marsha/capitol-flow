@@ -1062,7 +1062,7 @@
       '<div class="uv-scroll"><table class="uv-table">' +
         '<thead><tr><th scope="col">Ticker</th><th scope="col" class="uv-sec">Sector</th><th scope="col" class="uv-dt">Date</th><th scope="col">RVOL</th>' +
         '<th scope="col" class="uv-opt">Volume</th><th scope="col" class="uv-opt">20D avg</th><th scope="col" class="uv-opt">$ Volume</th>' +
-        '<th scope="col">Chg</th><th scope="col">Day</th></tr></thead>' +
+        '<th scope="col">Chg</th><th scope="col">Day</th><th scope="col" class="uv-lk"><span class="sr-only">Links</span></th></tr></thead>' +
         '<tbody id="uv-rows"></tbody></table></div>' +
       '<div class="bm-more" id="uv-more"></div>' +
     '</section>';
@@ -1081,7 +1081,146 @@
       '<td class="uv-opt">' + (dv === '—' ? dv : '$' + dv) + '</td>' +
       '<td>' + chg + '</td>' +
       '<td class="uv-dir">' + dir + '</td>' +
+      '<td class="uv-lk">' + uvLinks(r.ticker) + '</td>' +
     '</tr>';
+  }
+  // Two outbound links per screener row. TradingView: the CHART route, because symbol pages
+  // need an exchange prefix this data does not carry. Robinhood: the STOCK page -- there is no
+  // public per-ticker options or chart URL -- with dotted tickers mapped to a dash (BRK.B -> BRK-B).
+  // Narrow screens show TV / RH; the aria-label always names the full destination.
+  function uvLinks(tk) {
+    var q = encodeURIComponent(tk);
+    return '<a class="opt-link" href="https://www.tradingview.com/chart/?symbol=' + q + '" target="_blank" rel="noopener noreferrer" aria-label="' +
+        esc('Open ' + tk + ' on TradingView, new tab') + '"><span class="lk-l">TradingView</span><span class="lk-s" aria-hidden="true">TV</span> ↗</a>' +
+      '<a class="opt-link" href="https://robinhood.com/us/en/stocks/' + encodeURIComponent(String(tk).replace(/\./g, '-')) + '/" target="_blank" rel="noopener noreferrer" aria-label="' +
+        esc('Open ' + tk + ' on Robinhood, new tab') + '"><span class="lk-l">Robinhood</span><span class="lk-s" aria-hidden="true">RH</span> ↗</a>';
+  }
+
+  // ---- Stock page: the volume picture for a ticker the screener lists (#uv-stock).
+  // Rendered only when the ticker is in D.unusual_volume.recent AND prices[tk].daily has at
+  // least 25 usable bars; otherwise '' (most screener names have no OHLCV in the bundle --
+  // expected, not an error). Never fetches, never fills in a missing series.
+  // The math mirrors pipeline/unusual_volume.py exactly (SMA-seeded EMA, MACD 12/26/9, half-days
+  // and the in-progress session dropped, average = mean of the 20 sessions BEFORE the bar);
+  // checked against every `fires` row that has bundle prices: impulse and avg20 agree on all.
+  var UVS_W = 600, UVS_H = 140;
+  function uvHalfDay(t) {
+    var m = t.slice(5);
+    if (m === '12-24' || m === '07-03') return true;
+    if (m.slice(0, 2) !== '11') return false;
+    var y = +t.slice(0, 4), first = new Date(Date.UTC(y, 10, 1)).getUTCDay();
+    var thu = 1 + ((4 - first + 7) % 7) + 21;            // fourth Thursday of November
+    return +t.slice(8, 10) === thu + 1;                   // the day after it
+  }
+  function uvEma(v, n) {
+    var out = v.map(function () { return null; });
+    if (v.length < n) return out;
+    var k = 2 / (n + 1), prev = 0;
+    for (var i = 0; i < n; i++) prev += v[i];
+    prev /= n; out[n - 1] = prev;
+    for (i = n; i < v.length; i++) { prev = v[i] * k + prev * (1 - k); out[i] = prev; }
+    return out;
+  }
+  function uvImpulse(c) {
+    var e = uvEma(c, 13), f = uvEma(c, 12), s = uvEma(c, 26), idx = [], line = [];
+    c.forEach(function (_, i) { if (f[i] != null && s[i] != null) { idx.push(i); line.push(f[i] - s[i]); } });
+    var h = c.map(function () { return null; });
+    if (idx.length >= 9) {
+      var sg = uvEma(line, 9);
+      idx.forEach(function (i, j) { if (sg[j] != null) h[i] = line[j] - sg[j]; });
+    }
+    return c.map(function (_, i) {
+      if (!i || e[i] == null || e[i - 1] == null || h[i] == null || h[i - 1] == null) return null;
+      return (e[i] > e[i - 1] && h[i] > h[i - 1]) ? 'GREEN' : (e[i] < e[i - 1] && h[i] < h[i - 1]) ? 'RED' : 'BLUE';
+    });
+  }
+  function uvStockBlock(tk) {
+    var u = uvData();
+    if (!u.meta || !u.rows.some(function (r) { return r.ticker === tk; })) return '';
+    var p = D.prices && D.prices[tk];
+    if (!p || !Array.isArray(p.daily)) return '';
+    var all = p.daily.filter(function (b) { return b && validDate(b.t) && fnum(b.v) && b.v > 0 && fnum(b.c) && b.c > 0; });
+    if (TODAY && all.length && all[all.length - 1].t >= TODAY) all = all.slice(0, -1);   // session may be in progress
+    var halves = all.filter(function (b) { return uvHalfDay(b.t); });
+    var bars = all.filter(function (b) { return !uvHalfDay(b.t); });
+    if (bars.length < 25) return '';
+
+    var narrow = typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 359px)').matches;
+    var n = Math.min(narrow ? 30 : 60, bars.length - 20);
+    var start = bars.length - n;
+    var fired = {};
+    [u.meta.recent, u.meta.fires].forEach(function (list) {
+      (Array.isArray(list) ? list : []).forEach(function (r) { if (r && r.ticker === tk && validDate(r.date)) fired[r.date] = true; });
+    });
+    var win = [];
+    for (var i = start; i < bars.length; i++) {
+      var a = 0;
+      for (var j = i - 20; j < i; j++) a += bars[j].v;
+      a /= 20;
+      win.push({ t: bars[i].t, v: bars[i].v, a: a, c: bars[i].c, pc: bars[i - 1].c, f: !!fired[bars[i].t] });
+    }
+    var maxV = 0;
+    win.forEach(function (w) { maxV = Math.max(maxV, w.v, w.a); });
+    if (!(maxV > 0)) return '';
+    var top = UVS_H * 0.84;                                 // headroom for the ▼ markers
+    var slot = UVS_W / n, bw = Math.max(1, slot * 0.7);
+    var y = function (v) { return UVS_H - v / maxV * top; };
+    var cx = function (k) { return slot * k + slot / 2; };
+    var rx = function (v) { return (v / (v >= 1e9 ? 1e9 : 1e6)).toFixed(1) + (v >= 1e9 ? 'B' : 'M'); };
+    var chgTxt = function (w) {
+      var c = (w.c - w.pc) / w.pc * 100;
+      return fnum(c) ? (c > 0 ? '+' : c < 0 ? '−' : '') + Math.abs(c).toFixed(1) + '%' : '—';
+    };
+    var tip = function (w) {
+      return md(w.t) + ' · ' + uvCompact(w.v) + ' shares · 20-day avg ' + uvCompact(w.a) + ' · ' + (w.v / w.a).toFixed(1) + '× · close ' + chgTxt(w) + (w.f ? ' · UNUSUAL' : '');
+    };
+    var rects = '', hits = '', marks = '';
+    win.forEach(function (w, k) {
+      var yy = y(w.v);
+      rects += '<rect class="uvs-bar' + (w.f ? ' f' : '') + '" x="' + (cx(k) - bw / 2).toFixed(2) + '" y="' + yy.toFixed(2) +
+        '" width="' + bw.toFixed(2) + '" height="' + (UVS_H - yy).toFixed(2) + '"/>';
+      hits += '<rect class="uvs-hit" x="' + (slot * k).toFixed(2) + '" y="0" width="' + slot.toFixed(2) + '" height="' + UVS_H + '"><title>' + esc(tip(w)) + '</title></rect>';
+      if (w.f) marks += '<i class="uvs-mk" style="left:' + (cx(k) / UVS_W * 100).toFixed(2) + '%;top:' + (yy / UVS_H * 100).toFixed(2) + '%">▼</i>';
+    });
+    var pts = win.map(function (w, k) { return cx(k).toFixed(2) + ',' + y(w.a).toFixed(2); }).join(' ');
+    var nf = win.filter(function (w) { return w.f; }).length;
+    var last = win[win.length - 1];
+    var imp = uvImpulse(bars.map(function (b) { return b.c; }))[bars.length - 1];
+    var hw = halves.filter(function (b) { return b.t >= win[0].t; });
+    var first = win[0];
+
+    var table = '<table><thead><tr><th scope="col">Date</th><th scope="col">Volume</th><th scope="col">20D avg</th><th scope="col">× avg</th><th scope="col">Close chg</th><th scope="col">Flag</th></tr></thead><tbody>' +
+      win.slice().reverse().map(function (w) {
+        return '<tr><td>' + esc(mdy(w.t)) + '</td><td>' + uvCompact(w.v) + '</td><td>' + uvCompact(w.a) + '</td><td>' + (w.v / w.a).toFixed(1) + '×</td><td>' +
+          chgTxt(w) + '</td><td>' + (w.f ? '<b>UNUSUAL</b>' : '') + '</td></tr>';
+      }).join('') + '</tbody></table>';
+
+    return '<section class="block uvs" id="uv-stock" aria-labelledby="uvs-h">' +
+      '<div class="micro">Unusual volume · daily</div><h3 id="uvs-h" class="display">The volume</h3>' +
+      '<div class="uvs-read micro">' +
+        '<span>' + esc(md(last.t)) + ' <b>' + uvCompact(last.v) + ' vs ' + uvCompact(last.a) + ' · ' + (last.v / last.a).toFixed(1) + '×</b></span>' +
+        (imp ? '<span>Elder Impulse <b>' + imp + '</b></span>' : '') +
+        '<span><b>' + plural(nf, 'unusual day') + ' in ' + n + '</b></span>' +
+      '</div>' +
+      '<div class="uvs-legend micro" aria-hidden="true">' +
+        '<span><i class="uvs-sw"></i>Daily volume</span><span><i class="uvs-sw f"></i><b class="uvs-tri">▼</b>Flagged UNUSUAL</span><span><i class="uvs-sw ln"></i>20-day average</span>' +
+      '</div>' +
+      '<div class="uvs-plot" aria-hidden="true">' +
+        '<span class="oih-y" style="top:' + ((1 - top / UVS_H) * 100).toFixed(1) + '%">' + rx(maxV) + '</span>' +
+        '<svg class="uvs-svg" viewBox="0 0 ' + UVS_W + ' ' + UVS_H + '" preserveAspectRatio="none" focusable="false">' +
+          rects +
+          '<polyline class="uvs-halo" vector-effect="non-scaling-stroke" points="' + pts + '"/>' +
+          '<polyline class="uvs-avg" vector-effect="non-scaling-stroke" points="' + pts + '"/>' +
+          hits +
+        '</svg>' + marks +
+      '</div>' +
+      '<div class="oih-x micro" aria-hidden="true"><span>' + esc(md(first.t)) + '</span><span>' + esc(md(last.t)) + '</span></div>' +
+      '<span class="sr-only">Bar chart of ' + esc(tk) + ' daily share volume for the ' + n + ' sessions from ' + esc(mdy(first.t)) + ' to ' + esc(mdy(last.t)) +
+        ', with a line for the 20-day average. ' + plural(nf, 'session') + ' flagged unusual. The full figures are in the table below.</span>' +
+      '<p class="opt-foot">Each bar is one session’s share volume; the line averages the 20 sessions before it. A bar above the line traded more shares than usual — it does not say which way the price went. ▼ marks the sessions the unusual-volume screen flagged.' +
+        (hw.length ? ' Half-day sessions (' + esc(hw.map(function (b) { return md(b.t); }).join(', ')) + ') are left out, as in the screen.' : '') + '</p>' +
+      '<details class="table"><summary>VIEW VOLUME TABLE</summary><div class="scroll">' + table + '</div></details>' +
+    '</section>';
   }
   function renderUv() {
     var tb = $('#uv-rows'); if (!tb) return;
@@ -1380,6 +1519,8 @@
         '</div>';
     }
 
+    var uvs = '';
+    try { uvs = uvStockBlock(tk); } catch (e) { uvs = ''; }
     var html =
       '<button type="button" class="back" data-action="back" aria-label="Back to dashboard">← ALL SIGNALS</button>' +
       '<section class="d-hero" aria-labelledby="d-h">' +
@@ -1398,13 +1539,14 @@
 
       (hasPrices(tk) ? chartCard(tk) : chartFallback(tk)) +
 
-      '<div class="d-cols">' +
+      '<div class="d-cols' + (uvs ? ' d-cols-uv' : '') + '">' +
         '<section class="block" aria-labelledby="who-h"><div class="micro">Who traded ' + esc(tk) + '</div><h3 id="who-h" class="display">The trades</h3>' +
           detailInsNote(trades) +
           detailOvNote(trades) +
           (trades.length ? '<ul class="trades">' + trades.map(function (t) { return tradeRow(t, { since: true }); }).join('') + '</ul>' : '<p class="empty">No disclosed trades.</p>') +
         '</section>' +
         '<div id="opt-slot" class="opt-slot" data-opt-tk="' + esc(tk) + '"></div>' +
+        uvs +
         '<div id="oih-slot" class="oih-slot" data-oih-tk="' + esc(tk) + '"></div>' +
         // Omit THE NEWS entirely when there are no headlines (same rule as BASICS).
         ((D.news[tk] || []).length

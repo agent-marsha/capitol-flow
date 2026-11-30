@@ -2786,5 +2786,23 @@
 "industry": "Oil & Gas Refining & Marketing",
 "sic": "2911",
 "source": "sec+yahoo"
+},
+"FWONK": {
+"ticker": "FWONK",
+"name": "Formula One Group",
+"description": "Formula One Group, together with its subsidiaries, engages in the motorsports business in the United States, the United Kingdom, Spain, and internationally.",
+"sector": "Communication Services",
+"industry": "Entertainment",
+"sic": "4833",
+"source": "sec+yahoo"
+},
+"SIRI": {
+"ticker": "SIRI",
+"name": "Sirius XM Holdings Inc.",
+"description": "Sirius XM Holdings Inc. operates as an audio entertainment company in North America. It operates through two segments, Sirius XM, and Pandora and Off-platform.",
+"sector": "Communication Services",
+"industry": "Entertainment",
+"sic": "4832",
+"source": "sec+yahoo"
 }
 }

@@ -539,6 +539,16 @@
   "chamber": "Senate",
   "official_full": "John Fetterman"
  },
+ "Sen. John W Hickenlooper": {
+  "bioguide": "H000273",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H000273.jpg",
+  "state": "CO",
+  "state_name": "Colorado",
+  "party": "Democrat",
+  "district": null,
+  "chamber": "Senate",
+  "official_full": "John W. Hickenlooper"
+ },
  "Sen. Mark R Warner": {
   "bioguide": "W000805",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/W000805.jpg",

@@ -5,12 +5,6 @@
 "sic": "3571",
 "industry": "Electronic Computers"
 },
-"ABNB": {
-"name": "Airbnb, Inc.",
-"sector": "Industrials",
-"sic": "7340",
-"industry": "Services-To Dwellings & Other Buildings"
-},
 "ABT": {
 "name": "ABBOTT LABORATORIES",
 "sector": "Healthcare",
@@ -232,6 +226,12 @@
 "sector": "Industrials",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
+},
+"FWONK": {
+"name": "Liberty Media Corp",
+"sector": "Communication Services",
+"sic": "4833",
+"industry": "Television Broadcasting Stations"
 },
 "GIS": {
 "name": "GENERAL MILLS INC",

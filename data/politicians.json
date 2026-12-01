@@ -200,8 +200,8 @@
   "official_full": "Julie Johnson"
  },
  "Hon. Kevin Hern": {
-  "bioguide": "H001082",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001082.jpg",
+  "bioguide": "T000493",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/T000493.jpg",
   "state": "OK",
   "state_name": "Oklahoma",
   "party": "Republican",
@@ -429,16 +429,6 @@
   "chamber": "House",
   "official_full": "Thomas R. Suozzi"
  },
- "Hon. Vince Fong": {
-  "bioguide": "F000480",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/F000480.jpg",
-  "state": "CA",
-  "state_name": "California",
-  "party": "Republican",
-  "district": 20,
-  "chamber": "House",
-  "official_full": "Vince Fong"
- },
  "Sen. A. Mitchell McConnell, Jr.": {
   "bioguide": "M000355",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M000355.jpg",
@@ -448,16 +438,6 @@
   "district": null,
   "chamber": "Senate",
   "official_full": "Mitch McConnell"
- },
- "Sen. Alan Armstrong": {
-  "bioguide": "A000383",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/A000383.jpg",
-  "state": "OK",
-  "state_name": "Oklahoma",
-  "party": "Republican",
-  "district": null,
-  "chamber": "Senate",
-  "official_full": "Alan Armstrong"
  },
  "Sen. Angus S King, Jr.": {
   "bioguide": "K000383",

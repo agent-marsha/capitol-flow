@@ -2804,5 +2804,168 @@
 "industry": "Entertainment",
 "sic": "4832",
 "source": "sec+yahoo"
+},
+"ACN": {
+"ticker": "ACN",
+"name": "Accenture plc",
+"description": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific.",
+"sector": "Technology",
+"industry": "Information Technology Services",
+"sic": "7389",
+"source": "sec+yahoo"
+},
+"AMH": {
+"ticker": "AMH",
+"name": "American Homes 4 Rent",
+"description": "American Homes 4 Rent is a leading large-scale integrated owner, operator and developer of single-family rental homes. The firm is an internally managed real estate investment trust focused on developing, renovating, leasing and managing homes as rental properties.",
+"sector": "Real Estate",
+"industry": "REIT - Residential",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"APHKX": {
+"ticker": "APHKX",
+"name": "Artisan International Value Instl",
+"description": "The focus of the investment process is on individual companies, not on selection of countries or regions.",
+"sector": null,
+"industry": null,
+"sic": null,
+"source": "yahoo"
+},
+"ARMK": {
+"ticker": "ARMK",
+"name": "Aramark",
+"description": "Aramark provides food and facilities services to education, healthcare, business and industry, sports, leisure, and corrections clients in the United States and internationally.",
+"sector": "Industrials",
+"industry": "Specialty Business Services",
+"sic": "5812",
+"source": "sec+yahoo"
+},
+"BJ": {
+"ticker": "BJ",
+"name": "BJ's Wholesale Club Holdings, Inc.",
+"description": "BJ's Wholesale Club Holdings, Inc., together with its subsidiaries, operates membership warehouse clubs on the eastern half of the United States. The company offers groceries, fresh food, general merchandise, gasoline, and other ancillary services.",
+"sector": "Consumer Defensive",
+"industry": "Discount Stores",
+"sic": "5331",
+"source": "sec+yahoo"
+},
+"CDW": {
+"ticker": "CDW",
+"name": "CDW Corporation",
+"description": "CDW Corporation provides information technology (IT) solutions in the United States, the United Kingdom, and Canada. It operates through three segments: Commercial, Government, and Education.",
+"sector": "Technology",
+"industry": "Information Technology Services",
+"sic": "5961",
+"source": "sec+yahoo"
+},
+"CSGP": {
+"ticker": "CSGP",
+"name": "CoStar Group, Inc.",
+"description": "CoStar Group, Inc. provides information, analytics, and online marketplace services to real estate and related business communities in the United States, Australia, Canada, Europe, the Asia Pacific, and Latin America.",
+"sector": "Real Estate",
+"industry": "Real Estate Services",
+"sic": "7389",
+"source": "sec+yahoo"
+},
+"FISV": {
+"ticker": "FISV",
+"name": "Fiserv, Inc.",
+"description": "Operates in services-business services, nec.",
+"sector": null,
+"industry": "Services-Business Services, NEC",
+"sic": "7389",
+"source": "sec+yahoo",
+"description_from": "sic"
+},
+"ICE": {
+"ticker": "ICE",
+"name": "Intercontinental Exchange, Inc.",
+"description": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East.",
+"sector": "Financial Services",
+"industry": "Financial Data & Stock Exchanges",
+"sic": "6200",
+"source": "sec+yahoo"
+},
+"J": {
+"ticker": "J",
+"name": "Jacobs Solutions Inc.",
+"description": "Jacobs Solutions Inc. engages in the infrastructure and advanced facilities, and consulting businesses in the United States, Europe, Canada, India, Asia, Australia, New Zealand, the Middle East, and Africa.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "1600",
+"source": "sec+yahoo"
+},
+"KKR": {
+"ticker": "KKR",
+"name": "KKR & Co. Inc.",
+"description": "KKR & Co. Inc. is a private equity and real estate investment firm specializing in direct and fund of fund investments.",
+"sector": "Financial Services",
+"industry": "Asset Management",
+"sic": "6282",
+"source": "sec+yahoo"
+},
+"KLAC": {
+"ticker": "KLAC",
+"name": "KLA Corporation",
+"description": "KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards.",
+"sector": "Technology",
+"industry": "Semiconductor Equipment & Materials",
+"sic": "3827",
+"source": "sec+yahoo"
+},
+"MCK": {
+"ticker": "MCK",
+"name": "McKesson Corporation",
+"description": "McKesson Corporation provides healthcare services in the United States and internationally. It operates through four segments: North American Pharmaceutical, Oncology & Multispecialty, Prescription Technology Solutions, and Medical-Surgical Solutions.",
+"sector": "Healthcare",
+"industry": "Medical Distribution",
+"sic": "5122",
+"source": "sec+yahoo"
+},
+"MCO": {
+"ticker": "MCO",
+"name": "Moody's Corporation",
+"description": "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, Colombia, and the Asia Pacific.",
+"sector": "Financial Services",
+"industry": "Financial Data & Stock Exchanges",
+"sic": "7320",
+"source": "sec+yahoo"
+},
+"NOC": {
+"ticker": "NOC",
+"name": "Northrop Grumman Corporation",
+"description": "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3812",
+"source": "sec+yahoo"
+},
+"PNC": {
+"ticker": "PNC",
+"name": "The PNC Financial Services Group, Inc.",
+"description": "The PNC Financial Services Group, Inc. operates as a diversified financial services company in the United States. It operates through three segments: Retail Banking, Corporate & Institutional Banking, and Asset Management Group segments.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6021",
+"source": "sec+yahoo"
+},
+"TDG": {
+"ticker": "TDG",
+"name": "TransDigm Group Incorporated",
+"description": "TransDigm Group Incorporated designs, produces, and supplies aircraft components in the United States and internationally.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3728",
+"source": "sec+yahoo"
+},
+"VRTX": {
+"ticker": "VRTX",
+"name": "Vertex Pharmaceuticals Incorporated",
+"description": "Vertex Pharmaceuticals Incorporated operates as a biotechnology company in the United States, Europe, and internationally.",
+"sector": "Healthcare",
+"industry": "Biotechnology",
+"sic": "2834",
+"source": "sec+yahoo"
 }
 }

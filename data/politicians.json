@@ -200,8 +200,8 @@
   "official_full": "Julie Johnson"
  },
  "Hon. Kevin Hern": {
-  "bioguide": "T000493",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/T000493.jpg",
+  "bioguide": "H001082",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001082.jpg",
   "state": "OK",
   "state_name": "Oklahoma",
   "party": "Republican",
@@ -428,6 +428,16 @@
   "district": 3,
   "chamber": "House",
   "official_full": "Thomas R. Suozzi"
+ },
+ "Hon. William R. Keating": {
+  "bioguide": "K000375",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/K000375.jpg",
+  "state": "MA",
+  "state_name": "Massachusetts",
+  "party": "Democrat",
+  "district": 9,
+  "chamber": "House",
+  "official_full": "William R. Keating"
  },
  "Sen. A. Mitchell McConnell, Jr.": {
   "bioguide": "M000355",

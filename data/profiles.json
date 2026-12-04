@@ -437,23 +437,11 @@
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
 },
-"FDX": {
-"name": "FEDEX CORP",
-"sector": "Industrials",
-"sic": "4513",
-"industry": "Air Courier Services"
-},
 "GLD": {
 "name": "SPDR GOLD TRUST",
 "sector": "Financial Services",
 "sic": "6221",
 "industry": "Commodity Contracts Brokers & Dealers"
-},
-"GLW": {
-"name": "CORNING INC /NY",
-"sector": "Basic Materials",
-"sic": "3357",
-"industry": "Drawing & Insulating of  Nonferrous Wire"
 },
 "GME": {
 "name": "GameStop Corp.",
@@ -503,6 +491,12 @@
 "sic": "5211",
 "industry": "Retail-Lumber & Other Building Materials Dealers"
 },
+"LRCX": {
+"name": "LAM RESEARCH CORP",
+"sector": "Industrials",
+"sic": "3559",
+"industry": "Special Industry Machinery, NEC"
+},
 "MA": {
 "name": "Mastercard Inc",
 "sector": "Financial Services",
@@ -538,6 +532,12 @@
 "sector": "Healthcare",
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
+},
+"MRSH": {
+"name": "MARSH & MCLENNAN COMPANIES, INC.",
+"sector": "Financial Services",
+"sic": "6411",
+"industry": "Insurance Agents, Brokers & Service"
 },
 "MS": {
 "name": "MORGAN STANLEY",
@@ -610,6 +610,12 @@
 "sector": "Consumer Defensive",
 "sic": "2840",
 "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+},
+"PLD": {
+"name": "Prologis, Inc.",
+"sector": "Financial Services",
+"sic": "6798",
+"industry": "Real Estate Investment Trusts"
 },
 "PLTR": {
 "name": "Palantir Technologies Inc.",

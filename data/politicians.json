@@ -79,6 +79,16 @@
   "chamber": "House",
   "official_full": "David Kustoff"
  },
+ "Hon. Debbie Dingell": {
+  "bioguide": "D000624",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/D000624.jpg",
+  "state": "MI",
+  "state_name": "Michigan",
+  "party": "Democrat",
+  "district": 6,
+  "chamber": "House",
+  "official_full": "Debbie Dingell"
+ },
  "Hon. Donald Sternoff Beyer Jr": {
   "bioguide": "B001292",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/B001292.jpg",

@@ -229,16 +229,6 @@
   "chamber": "House",
   "official_full": "Laurel M. Lee"
  },
- "Hon. Lisa McClain": {
-  "bioguide": "M001136",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001136.jpg",
-  "state": "MI",
-  "state_name": "Michigan",
-  "party": "Republican",
-  "district": 9,
-  "chamber": "House",
-  "official_full": "Lisa C. McClain"
- },
  "Hon. Lloyd Doggett": {
   "bioguide": "D000399",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/D000399.jpg",
@@ -329,16 +319,6 @@
   "chamber": "House",
   "official_full": "Rick W. Allen"
  },
- "Hon. Rick Larsen": {
-  "bioguide": "L000560",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/L000560.jpg",
-  "state": "WA",
-  "state_name": "Washington",
-  "party": "Democrat",
-  "district": 2,
-  "chamber": "House",
-  "official_full": "Rick Larsen"
- },
  "Hon. Robert E. Latta": {
   "bioguide": "L000566",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/L000566.jpg",
@@ -368,6 +348,16 @@
   "district": 2,
   "chamber": "House",
   "official_full": "Rudy Yakym III"
+ },
+ "Hon. Sam T. Liccardo": {
+  "bioguide": "L000607",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/L000607.jpg",
+  "state": "CA",
+  "state_name": "California",
+  "party": "Democrat",
+  "district": 16,
+  "chamber": "House",
+  "official_full": "Sam T. Liccardo"
  },
  "Hon. Scott H. Peters": {
   "bioguide": "P000608",
@@ -549,16 +539,6 @@
   "chamber": "Senate",
   "official_full": "John W. Hickenlooper"
  },
- "Sen. Mark R Warner": {
-  "bioguide": "W000805",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/W000805.jpg",
-  "state": "VA",
-  "state_name": "Virginia",
-  "party": "Democrat",
-  "district": null,
-  "chamber": "Senate",
-  "official_full": "Mark R. Warner"
- },
  "Sen. Rafael E Cruz": {
   "bioguide": "C001098",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/C001098.jpg",
@@ -618,5 +598,15 @@
   "district": null,
   "chamber": "Senate",
   "official_full": "Shelley Moore Capito"
+ },
+ "Sen. Timothy P Sheehy": {
+  "bioguide": "S001232",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/S001232.jpg",
+  "state": "MT",
+  "state_name": "Montana",
+  "party": "Republican",
+  "district": null,
+  "chamber": "Senate",
+  "official_full": "Tim Sheehy"
  }
 }

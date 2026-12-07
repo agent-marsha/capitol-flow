@@ -29,24 +29,6 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
-"AEIS": {
-"name": "ADVANCED ENERGY INDUSTRIES INC",
-"sector": "Technology",
-"sic": "3679",
-"industry": "Electronic Components, NEC"
-},
-"ALGM": {
-"name": "ALLEGRO MICROSYSTEMS, INC.",
-"sector": "Technology",
-"sic": "3674",
-"industry": "Semiconductors & Related Devices"
-},
-"ALKS": {
-"name": "Alkermes plc.",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
 "ALNY": {
 "name": "ALNYLAM PHARMACEUTICALS, INC.",
 "sector": "Healthcare",
@@ -107,11 +89,23 @@
 "sic": "3714",
 "industry": "Motor Vehicle Parts & Accessories"
 },
+"ARE": {
+"name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+"sector": "Financial Services",
+"sic": "6798",
+"industry": "Real Estate Investment Trusts"
+},
 "ARGX": {
 "name": "ARGENX SE",
 "sector": "Healthcare",
 "sic": "2836",
 "industry": "Biological Products, (No Diagnostic Substances)"
+},
+"ARMK": {
+"name": "Aramark",
+"sector": "Consumer Cyclical",
+"sic": "5812",
+"industry": "Retail-Eating  Places"
 },
 "ASML": {
 "name": "ASML HOLDING NV",
@@ -124,6 +118,12 @@
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
+},
+"AZN": {
+"name": "ASTRAZENECA PLC",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
 },
 "AZO": {
 "name": "AUTOZONE INC",
@@ -149,11 +149,59 @@
 "sic": "3672",
 "industry": "Printed Circuit Boards"
 },
+"BJ": {
+"name": "BJ's Wholesale Club Holdings, Inc.",
+"sector": "Consumer Cyclical",
+"sic": "5331",
+"industry": "Retail-Variety Stores"
+},
+"BNS": {
+"name": "BANK OF NOVA SCOTIA",
+"sector": "Financial Services",
+"sic": "6022",
+"industry": "State Commercial Banks"
+},
+"BP": {
+"name": "BP PLC",
+"sector": "Energy",
+"sic": "2911",
+"industry": "Petroleum Refining"
+},
 "CACI": {
 "name": "CACI INTERNATIONAL INC /DE/",
 "sector": "Technology",
 "sic": "7373",
 "industry": "Services-Computer Integrated Systems Design"
+},
+"CBOE": {
+"name": "Cboe Global Markets, Inc.",
+"sector": "Financial Services",
+"sic": "6200",
+"industry": "Security & Commodity Brokers, Dealers, Exchanges & Services"
+},
+"CDW": {
+"name": "CDW Corp",
+"sector": "Consumer Cyclical",
+"sic": "5961",
+"industry": "Retail-Catalog & Mail-Order Houses"
+},
+"CEG": {
+"name": "Constellation Energy Corp",
+"sector": "Utilities",
+"sic": "4911",
+"industry": "Electric Services"
+},
+"CF": {
+"name": "CF Industries Holdings, Inc.",
+"sector": "Basic Materials",
+"sic": "2870",
+"industry": "Agricultural Chemicals"
+},
+"CIEN": {
+"name": "CIENA CORP",
+"sector": "Technology",
+"sic": "3661",
+"industry": "Telephone & Telegraph Apparatus"
 },
 "CINF": {
 "name": "CINCINNATI FINANCIAL CORP",
@@ -173,11 +221,35 @@
 "sic": "5812",
 "industry": "Retail-Eating  Places"
 },
+"CMI": {
+"name": "CUMMINS INC",
+"sector": "Industrials",
+"sic": "3510",
+"industry": "Engines & Turbines"
+},
+"CMS": {
+"name": "CMS ENERGY CORP",
+"sector": "Utilities",
+"sic": "4931",
+"industry": "Electric & Other Services Combined"
+},
+"COO": {
+"name": "COOPER COMPANIES, INC.",
+"sector": "Healthcare",
+"sic": "3851",
+"industry": "Ophthalmic Goods"
+},
 "COST": {
 "name": "COSTCO WHOLESALE CORP /NEW",
 "sector": "Consumer Defensive",
 "sic": "5331",
 "industry": "Retail-Variety Stores"
+},
+"CPB": {
+"name": "CAMPBELL'S Co",
+"sector": "Consumer Defensive",
+"sic": "2000",
+"industry": "Food and Kindred Products"
 },
 "CSCO": {
 "name": "CISCO SYSTEMS, INC.",
@@ -185,17 +257,11 @@
 "sic": "3576",
 "industry": "Computer Communications Equipment"
 },
-"CTVA": {
-"name": "Corteva, Inc.",
-"sector": "Basic Materials",
-"sic": "0100",
-"industry": "Agricultural Production-Crops"
-},
-"CVX": {
-"name": "CHEVRON CORP",
-"sector": "Energy",
-"sic": "2911",
-"industry": "Petroleum Refining"
+"CVS": {
+"name": "CVS HEALTH Corp",
+"sector": "Healthcare",
+"sic": "5912",
+"industry": "Retail-Drug Stores and Proprietary Stores"
 },
 "DDOG": {
 "name": "Datadog, Inc.",
@@ -209,12 +275,6 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
-"DVN": {
-"name": "DEVON ENERGY CORP/DE",
-"sector": "Energy",
-"sic": "1311",
-"industry": "Crude Petroleum & Natural Gas"
-},
 "EL": {
 "name": "ESTEE LAUDER COMPANIES INC",
 "sector": "Consumer Defensive",
@@ -226,12 +286,6 @@
 "sector": "Industrials",
 "sic": "3590",
 "industry": "Misc Industrial & Commercial Machinery & Equipment"
-},
-"FIS": {
-"name": "Fidelity National Information Services, Inc.",
-"sector": "Industrials",
-"sic": "7389",
-"industry": "Services-Business Services, NEC"
 },
 "FWONK": {
 "name": "Liberty Media Corp",
@@ -268,72 +322,6 @@
 "sector": "Consumer Cyclical",
 "sic": "5211",
 "industry": "Retail-Lumber & Other Building Materials Dealers"
-},
-"HONA": {
-"name": "Honeywell Aerospace Inc.",
-"sector": "Industrials",
-"sic": "3724",
-"industry": "Aircraft Engines & Engine Parts"
-},
-"IBKR": {
-"name": "Interactive Brokers Group, Inc.",
-"sector": "Financial Services",
-"sic": "6211",
-"industry": "Security Brokers, Dealers & Flotation Companies"
-},
-"IBRX": {
-"name": "ImmunityBio, Inc.",
-"sector": "Healthcare",
-"sic": "2836",
-"industry": "Biological Products, (No Diagnostic Substances)"
-},
-"INTC": {
-"name": "INTEL CORP",
-"sector": "Technology",
-"sic": "3674",
-"industry": "Semiconductors & Related Devices"
-},
-"INTU": {
-"name": "INTUIT INC.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
-"ISRG": {
-"name": "INTUITIVE SURGICAL INC",
-"sector": "Healthcare",
-"sic": "3842",
-"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
-},
-"ITT": {
-"name": "ITT INC.",
-"sector": "Industrials",
-"sic": "3561",
-"industry": "Pumps & Pumping Equipment"
-},
-"JNJ": {
-"name": "JOHNSON & JOHNSON",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
-"JPM": {
-"name": "JPMORGAN CHASE & CO",
-"sector": "Financial Services",
-"sic": "6021",
-"industry": "National Commercial Banks"
-},
-"KO": {
-"name": "COCA COLA CO",
-"sector": "Consumer Defensive",
-"sic": "2080",
-"industry": "Beverages"
-},
-"KR": {
-"name": "KROGER CO",
-"sector": "Consumer Cyclical",
-"sic": "5411",
-"industry": "Retail-Grocery Stores"
 },
 "AAL": {
 "name": "American Airlines Group Inc.",
@@ -413,6 +401,12 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
+"CVX": {
+"name": "CHEVRON CORP",
+"sector": "Energy",
+"sic": "2911",
+"industry": "Petroleum Refining"
+},
 "DAL": {
 "name": "DELTA AIR LINES, INC.",
 "sector": "Industrials",
@@ -430,6 +424,12 @@
 "sector": "Consumer Cyclical",
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
+},
+"DVN": {
+"name": "DEVON ENERGY CORP/DE",
+"sector": "Energy",
+"sic": "1311",
+"industry": "Crude Petroleum & Natural Gas"
 },
 "F": {
 "name": "FORD MOTOR CO",
@@ -449,6 +449,12 @@
 "sic": "5734",
 "industry": "Retail-Computer & Computer Software Stores"
 },
+"HONA": {
+"name": "Honeywell Aerospace Inc.",
+"sector": "Industrials",
+"sic": "3724",
+"industry": "Aircraft Engines & Engine Parts"
+},
 "HOOD": {
 "name": "Robinhood Markets, Inc.",
 "sector": "Financial Services",
@@ -461,11 +467,35 @@
 "sic": "3570",
 "industry": "Computer & office Equipment"
 },
+"INTC": {
+"name": "INTEL CORP",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
 "IONQ": {
 "name": "IonQ, Inc.",
 "sector": "Technology",
 "sic": "7373",
 "industry": "Services-Computer Integrated Systems Design"
+},
+"JNJ": {
+"name": "JOHNSON & JOHNSON",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"JPM": {
+"name": "JPMORGAN CHASE & CO",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
+"KO": {
+"name": "COCA COLA CO",
+"sector": "Consumer Defensive",
+"sic": "2080",
+"industry": "Beverages"
 },
 "LCID": {
 "name": "Lucid Group, Inc.",

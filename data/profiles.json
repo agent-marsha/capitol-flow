@@ -401,12 +401,6 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
-"CVX": {
-"name": "CHEVRON CORP",
-"sector": "Energy",
-"sic": "2911",
-"industry": "Petroleum Refining"
-},
 "DAL": {
 "name": "DELTA AIR LINES, INC.",
 "sector": "Industrials",
@@ -424,12 +418,6 @@
 "sector": "Consumer Cyclical",
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
-},
-"DVN": {
-"name": "DEVON ENERGY CORP/DE",
-"sector": "Energy",
-"sic": "1311",
-"industry": "Crude Petroleum & Natural Gas"
 },
 "F": {
 "name": "FORD MOTOR CO",
@@ -508,12 +496,6 @@
 "sector": "Healthcare",
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
-},
-"LMT": {
-"name": "LOCKHEED MARTIN CORP",
-"sector": "Industrials",
-"sic": "3760",
-"industry": "Guided Missiles & Space Vehicles & Parts"
 },
 "LOW": {
 "name": "LOWES COMPANIES INC",
@@ -611,6 +593,12 @@
 "sic": "3021",
 "industry": "Rubber & Plastics Footwear"
 },
+"NOW": {
+"name": "ServiceNow, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "NVDA": {
 "name": "NVIDIA CORP",
 "sector": "Technology",
@@ -649,12 +637,6 @@
 },
 "PLTR": {
 "name": "Palantir Technologies Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
-"PTC": {
-"name": "PTC INC.",
 "sector": "Technology",
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
@@ -700,12 +682,6 @@
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
-},
-"SBUX": {
-"name": "STARBUCKS CORP",
-"sector": "Consumer Cyclical",
-"sic": "5810",
-"industry": "Retail-Eating & Drinking Places"
 },
 "SHOP": {
 "name": "SHOPIFY INC.",
@@ -790,12 +766,6 @@
 "sector": "Industrials",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
-},
-"UNH": {
-"name": "UNITEDHEALTH GROUP INC",
-"sector": "Healthcare",
-"sic": "6324",
-"industry": "Hospital & Medical Service Plans"
 },
 "USO": {
 "name": "United States Oil Fund, LP",

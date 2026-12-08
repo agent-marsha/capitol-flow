@@ -119,6 +119,16 @@
   "chamber": "House",
   "official_full": "Gilbert Ray Cisneros, Jr."
  },
+ "Hon. Greg Steube": {
+  "bioguide": "S001214",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/S001214.jpg",
+  "state": "FL",
+  "state_name": "Florida",
+  "party": "Republican",
+  "district": 17,
+  "chamber": "House",
+  "official_full": "W. Gregory Steube"
+ },
  "Hon. Harriet Hageman": {
   "bioguide": "H001096",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001096.jpg",
@@ -298,16 +308,6 @@
   "district": 17,
   "chamber": "House",
   "official_full": "Pete Sessions"
- },
- "Hon. Richard Dean Dr McCormick": {
-  "bioguide": "M001218",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001218.jpg",
-  "state": "GA",
-  "state_name": "Georgia",
-  "party": "Republican",
-  "district": 7,
-  "chamber": "House",
-  "official_full": "Richard McCormick"
  },
  "Hon. Richard W. Allen": {
   "bioguide": "A000372",
@@ -598,6 +598,16 @@
   "district": null,
   "chamber": "Senate",
   "official_full": "Shelley Moore Capito"
+ },
+ "Sen. Thomas H Tuberville": {
+  "bioguide": "T000278",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/T000278.jpg",
+  "state": "AL",
+  "state_name": "Alabama",
+  "party": "Republican",
+  "district": null,
+  "chamber": "Senate",
+  "official_full": "Tommy Tuberville"
  },
  "Sen. Timothy P Sheehy": {
   "bioguide": "S001232",

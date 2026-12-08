@@ -2967,5 +2967,14 @@
 "industry": "Biotechnology",
 "sic": "2834",
 "source": "sec+yahoo"
+},
+"PNFP": {
+"ticker": "PNFP",
+"name": "Pinnacle Financial Partners, Inc.",
+"description": "Pinnacle Financial Partners, Inc. operates as the bank holding company for Pinnacle Bank that provides various banking products and services to individuals, businesses, and professional entities in the United States.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6021",
+"source": "sec+yahoo"
 }
 }

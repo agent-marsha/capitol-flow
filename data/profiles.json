@@ -245,12 +245,6 @@
 "sic": "5331",
 "industry": "Retail-Variety Stores"
 },
-"CPB": {
-"name": "CAMPBELL'S Co",
-"sector": "Consumer Defensive",
-"sic": "2000",
-"industry": "Food and Kindred Products"
-},
 "CSCO": {
 "name": "CISCO SYSTEMS, INC.",
 "sector": "Technology",
@@ -262,6 +256,12 @@
 "sector": "Healthcare",
 "sic": "5912",
 "industry": "Retail-Drug Stores and Proprietary Stores"
+},
+"CVX": {
+"name": "CHEVRON CORP",
+"sector": "Energy",
+"sic": "2911",
+"industry": "Petroleum Refining"
 },
 "DDOG": {
 "name": "Datadog, Inc.",

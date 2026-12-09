@@ -39,6 +39,16 @@
   "chamber": "House",
   "official_full": "Carol D. Miller"
  },
+ "Hon. Daniel Goldman": {
+  "bioguide": "G000599",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/G000599.jpg",
+  "state": "NY",
+  "state_name": "New York",
+  "party": "Democrat",
+  "district": 10,
+  "chamber": "House",
+  "official_full": "Daniel S. Goldman"
+ },
  "Hon. Daniel Meuser": {
   "bioguide": "M001204",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001204.jpg",

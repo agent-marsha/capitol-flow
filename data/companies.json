@@ -2976,5 +2976,32 @@
 "industry": "Banks - Regional",
 "sic": "6021",
 "source": "sec+yahoo"
+},
+"EOG": {
+"ticker": "EOG",
+"name": "EOG Resources, Inc.",
+"description": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally.",
+"sector": "Energy",
+"industry": "Oil & Gas E&P",
+"sic": "1311",
+"source": "sec+yahoo"
+},
+"SPGI": {
+"ticker": "SPGI",
+"name": "S&P Global Inc.",
+"description": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets.",
+"sector": "Financial Services",
+"industry": "Financial Data & Stock Exchanges",
+"sic": "7320",
+"source": "sec+yahoo"
+},
+"TBLA": {
+"ticker": "TBLA",
+"name": "Taboola.com Ltd.",
+"description": "Taboola.com Ltd., together with its subsidiaries, operates an artificial intelligence-based algorithmic engine platform in Israel, the United States, the United Kingdom, Germany, and internationally.",
+"sector": "Communication Services",
+"industry": "Internet Content & Information",
+"sic": "7370",
+"source": "sec+yahoo"
 }
 }

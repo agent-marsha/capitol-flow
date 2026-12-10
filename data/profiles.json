@@ -143,6 +143,12 @@
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
 },
+"BEP": {
+"name": "Brookfield Renewable Partners L.P.",
+"sector": "Utilities",
+"sic": "4911",
+"industry": "Electric Services"
+},
 "BHE": {
 "name": "BENCHMARK ELECTRONICS INC",
 "sector": "Technology",
@@ -245,11 +251,35 @@
 "sic": "5331",
 "industry": "Retail-Variety Stores"
 },
+"CPB": {
+"name": "CAMPBELL'S Co",
+"sector": "Consumer Defensive",
+"sic": "2000",
+"industry": "Food and Kindred Products"
+},
+"CRWD": {
+"name": "CrowdStrike Holdings, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "CSCO": {
 "name": "CISCO SYSTEMS, INC.",
 "sector": "Technology",
 "sic": "3576",
 "industry": "Computer Communications Equipment"
+},
+"CSGP": {
+"name": "COSTAR GROUP, INC.",
+"sector": "Industrials",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
+"CTVA": {
+"name": "Corteva, Inc.",
+"sector": "Basic Materials",
+"sic": "0100",
+"industry": "Agricultural Production-Crops"
 },
 "CVS": {
 "name": "CVS HEALTH Corp",
@@ -275,11 +305,11 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
-"EL": {
-"name": "ESTEE LAUDER COMPANIES INC",
-"sector": "Consumer Defensive",
-"sic": "2844",
-"industry": "Perfumes, Cosmetics & Other Toilet Preparations"
+"DUK": {
+"name": "Duke Energy CORP",
+"sector": "Utilities",
+"sic": "4931",
+"industry": "Electric & Other Services Combined"
 },
 "ETN": {
 "name": "Eaton Corp plc",
@@ -293,35 +323,11 @@
 "sic": "4833",
 "industry": "Television Broadcasting Stations"
 },
-"GIS": {
-"name": "GENERAL MILLS INC",
-"sector": "Consumer Defensive",
-"sic": "2040",
-"industry": "Grain Mill Products"
-},
-"GOOG": {
-"name": "Alphabet Inc.",
-"sector": "Communication Services",
-"sic": "7370",
-"industry": "Services-Computer Programming, Data Processing, Etc."
-},
-"GOOGL": {
-"name": "Alphabet Inc.",
-"sector": "Communication Services",
-"sic": "7370",
-"industry": "Services-Computer Programming, Data Processing, Etc."
-},
-"GS": {
-"name": "GOLDMAN SACHS GROUP INC",
-"sector": "Financial Services",
-"sic": "6211",
-"industry": "Security Brokers, Dealers & Flotation Companies"
-},
-"HD": {
-"name": "HOME DEPOT, INC.",
-"sector": "Consumer Cyclical",
-"sic": "5211",
-"industry": "Retail-Lumber & Other Building Materials Dealers"
+"GEHC": {
+"name": "GE HealthCare Technologies Inc.",
+"sector": "Healthcare",
+"sic": "3844",
+"industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
 },
 "AAL": {
 "name": "American Airlines Group Inc.",
@@ -395,12 +401,6 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
-"CRWD": {
-"name": "CrowdStrike Holdings, Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
 "DAL": {
 "name": "DELTA AIR LINES, INC.",
 "sector": "Industrials",
@@ -419,11 +419,23 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
+"EL": {
+"name": "ESTEE LAUDER COMPANIES INC",
+"sector": "Consumer Defensive",
+"sic": "2844",
+"industry": "Perfumes, Cosmetics & Other Toilet Preparations"
+},
 "F": {
 "name": "FORD MOTOR CO",
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"GIS": {
+"name": "GENERAL MILLS INC",
+"sector": "Consumer Defensive",
+"sic": "2040",
+"industry": "Grain Mill Products"
 },
 "GLD": {
 "name": "SPDR GOLD TRUST",
@@ -436,6 +448,30 @@
 "sector": "Consumer Cyclical",
 "sic": "5734",
 "industry": "Retail-Computer & Computer Software Stores"
+},
+"GOOG": {
+"name": "Alphabet Inc.",
+"sector": "Communication Services",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
+"GOOGL": {
+"name": "Alphabet Inc.",
+"sector": "Communication Services",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
+"GS": {
+"name": "GOLDMAN SACHS GROUP INC",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"HD": {
+"name": "HOME DEPOT, INC.",
+"sector": "Consumer Cyclical",
+"sic": "5211",
+"industry": "Retail-Lumber & Other Building Materials Dealers"
 },
 "HONA": {
 "name": "Honeywell Aerospace Inc.",

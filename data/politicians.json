@@ -1,14 +1,4 @@
 {
- "Cleo Fields": {
-  "bioguide": "F000110",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/F000110.jpg",
-  "state": "LA",
-  "state_name": "Louisiana",
-  "party": "Democrat",
-  "district": 6,
-  "chamber": "House",
-  "official_full": "Cleo Fields"
- },
  "Hon. Ann Wagner": {
   "bioguide": "W000812",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/W000812.jpg",
@@ -58,16 +48,6 @@
   "district": 9,
   "chamber": "House",
   "official_full": "Daniel Meuser"
- },
- "Hon. Darrell E. Issa": {
-  "bioguide": "I000056",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/I000056.jpg",
-  "state": "CA",
-  "state_name": "California",
-  "party": "Republican",
-  "district": 48,
-  "chamber": "House",
-  "official_full": "Darrell Issa"
  },
  "Hon. David J. Taylor": {
   "bioguide": "T000490",
@@ -149,16 +129,6 @@
   "chamber": "House",
   "official_full": "Harriet M. Hageman"
  },
- "Hon. James A. Himes": {
-  "bioguide": "H001047",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001047.jpg",
-  "state": "CT",
-  "state_name": "Connecticut",
-  "party": "Democrat",
-  "district": 4,
-  "chamber": "House",
-  "official_full": "James A. Himes"
- },
  "Hon. James French Hill": {
   "bioguide": "H001072",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001072.jpg",
@@ -239,16 +209,6 @@
   "chamber": "House",
   "official_full": "Kevin Hern"
  },
- "Hon. Laurel Lee": {
-  "bioguide": "L000597",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/L000597.jpg",
-  "state": "FL",
-  "state_name": "Florida",
-  "party": "Republican",
-  "district": 15,
-  "chamber": "House",
-  "official_full": "Laurel M. Lee"
- },
  "Hon. Lloyd Doggett": {
   "bioguide": "D000399",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/D000399.jpg",
@@ -309,16 +269,6 @@
   "chamber": "House",
   "official_full": "Nancy Pelosi"
  },
- "Hon. Pete Sessions": {
-  "bioguide": "S000250",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/S000250.jpg",
-  "state": "TX",
-  "state_name": "Texas",
-  "party": "Republican",
-  "district": 17,
-  "chamber": "House",
-  "official_full": "Pete Sessions"
- },
  "Hon. Richard W. Allen": {
   "bioguide": "A000372",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/A000372.jpg",
@@ -348,16 +298,6 @@
   "district": 3,
   "chamber": "House",
   "official_full": "Robert F. Onder, Jr."
- },
- "Hon. Rudy C. Yakym III": {
-  "bioguide": "Y000067",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/Y000067.jpg",
-  "state": "IN",
-  "state_name": "Indiana",
-  "party": "Republican",
-  "district": 2,
-  "chamber": "House",
-  "official_full": "Rudy Yakym III"
  },
  "Hon. Sam T. Liccardo": {
   "bioguide": "L000607",

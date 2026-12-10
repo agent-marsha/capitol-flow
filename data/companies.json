@@ -3003,5 +3003,32 @@
 "industry": "Internet Content & Information",
 "sic": "7370",
 "source": "sec+yahoo"
+},
+"GEHC": {
+"ticker": "GEHC",
+"name": "GE HealthCare Technologies Inc.",
+"description": "GE HealthCare Technologies Inc. engages in the development, manufacture, and marketing of products, services, and complementary digital solutions used in the diagnosis, treatment, and monitoring of patients in the United States, Canada, and internationally.",
+"sector": "Healthcare",
+"industry": "Medical Devices",
+"sic": "3844",
+"source": "sec+yahoo"
+},
+"GWW": {
+"ticker": "GWW",
+"name": "W.W. Grainger, Inc.",
+"description": "W.W. Grainger, Inc., together with its subsidiaries, distributes maintenance, repair, and operating products and services primarily in North America, Japan, and the United Kingdom.",
+"sector": "Industrials",
+"industry": "Industrial Distribution",
+"sic": "5000",
+"source": "sec+yahoo"
+},
+"MMM": {
+"ticker": "MMM",
+"name": "3M Company",
+"description": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer.",
+"sector": "Industrials",
+"industry": "Conglomerates",
+"sic": "3841",
+"source": "sec+yahoo"
 }
 }

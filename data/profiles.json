@@ -419,12 +419,6 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
-"EL": {
-"name": "ESTEE LAUDER COMPANIES INC",
-"sector": "Consumer Defensive",
-"sic": "2844",
-"industry": "Perfumes, Cosmetics & Other Toilet Preparations"
-},
 "F": {
 "name": "FORD MOTOR CO",
 "sector": "Industrials",
@@ -448,12 +442,6 @@
 "sector": "Consumer Cyclical",
 "sic": "5734",
 "industry": "Retail-Computer & Computer Software Stores"
-},
-"GOOG": {
-"name": "Alphabet Inc.",
-"sector": "Communication Services",
-"sic": "7370",
-"industry": "Services-Computer Programming, Data Processing, Etc."
 },
 "GOOGL": {
 "name": "Alphabet Inc.",
@@ -587,6 +575,12 @@
 "sic": "6411",
 "industry": "Insurance Agents, Brokers & Service"
 },
+"MRVL": {
+"name": "Marvell Technology, Inc.",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
 "MS": {
 "name": "MORGAN STANLEY",
 "sector": "Financial Services",
@@ -640,6 +634,12 @@
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
+},
+"O": {
+"name": "REALTY INCOME CORP",
+"sector": "Financial Services",
+"sic": "6798",
+"industry": "Real Estate Investment Trusts"
 },
 "ORCL": {
 "name": "ORACLE CORP",
@@ -719,6 +719,12 @@
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
 },
+"ROK": {
+"name": "ROCKWELL AUTOMATION, INC",
+"sector": "Industrials",
+"sic": "3829",
+"industry": "Measuring & Controlling Devices, NEC"
+},
 "SHOP": {
 "name": "SHOPIFY INC.",
 "sector": "Technology",
@@ -773,12 +779,6 @@
 "sic": "4813",
 "industry": "Telephone Communications (No Radiotelephone)"
 },
-"TJX": {
-"name": "TJX COMPANIES INC /DE/",
-"sector": "Consumer Cyclical",
-"sic": "5651",
-"industry": "Retail-Family Clothing Stores"
-},
 "TMO": {
 "name": "THERMO FISHER SCIENTIFIC INC.",
 "sector": "Industrials",
@@ -820,12 +820,6 @@
 "sector": "Financial Services",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
-},
-"VSAT": {
-"name": "VIASAT INC",
-"sector": "Communication Services",
-"sic": "4899",
-"industry": "Communications Services, NEC"
 },
 "VXX": {
 "name": "BARCLAYS BANK PLC",

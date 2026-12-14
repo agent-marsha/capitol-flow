@@ -305,12 +305,6 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
-"DUK": {
-"name": "Duke Energy CORP",
-"sector": "Utilities",
-"sic": "4931",
-"industry": "Electric & Other Services Combined"
-},
 "ETN": {
 "name": "Eaton Corp plc",
 "sector": "Industrials",
@@ -328,6 +322,12 @@
 "sector": "Healthcare",
 "sic": "3844",
 "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
+},
+"GIS": {
+"name": "GENERAL MILLS INC",
+"sector": "Consumer Defensive",
+"sic": "2040",
+"industry": "Grain Mill Products"
 },
 "AAL": {
 "name": "American Airlines Group Inc.",
@@ -424,12 +424,6 @@
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
-},
-"GIS": {
-"name": "GENERAL MILLS INC",
-"sector": "Consumer Defensive",
-"sic": "2040",
-"industry": "Grain Mill Products"
 },
 "GLD": {
 "name": "SPDR GOLD TRUST",

@@ -129,6 +129,16 @@
   "chamber": "House",
   "official_full": "Harriet M. Hageman"
  },
+ "Hon. Jake Auchincloss": {
+  "bioguide": "A000148",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/A000148.jpg",
+  "state": "MA",
+  "state_name": "Massachusetts",
+  "party": "Democrat",
+  "district": 4,
+  "chamber": "House",
+  "official_full": "Jake Auchincloss"
+ },
  "Hon. James French Hill": {
   "bioguide": "H001072",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001072.jpg",

@@ -3030,5 +3030,14 @@
 "industry": "Conglomerates",
 "sic": "3841",
 "source": "sec+yahoo"
+},
+"STT": {
+"ticker": "STT",
+"name": "State Street Corporation",
+"description": "State Street Corporation provides various financial products and services to institutional investors.",
+"sector": "Financial Services",
+"industry": "Asset Management",
+"sic": "6022",
+"source": "sec+yahoo"
 }
 }

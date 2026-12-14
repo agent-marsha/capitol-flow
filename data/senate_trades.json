@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T14:36:40.894883Z",
+ "generated": "2026-12-14T13:36:13.804294Z",
  "source": "US Senate \u2014 Periodic Transaction Reports (via matr-co/senate-ptr mirror of efdsearch.senate.gov)",
- "mirror_updated": "2026-12-10T07:35:54+00:00",
- "count": 303,
+ "mirror_updated": "2026-12-13T15:55:33+00:00",
+ "count": 301,
  "transactions": [
   {
    "owner": "Self",
@@ -5721,44 +5721,6 @@
    "doc_id": "96db6e64-f7c3-4483-b0aa-af10ba2bdbbd",
    "ticker": "LOW",
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
-   "asset_type": "Stock"
-  },
-  {
-   "owner": "Self",
-   "asset_raw": "ALLEGHENY CNTY PA GO BDS SER. C",
-   "txn_type": "P",
-   "txn_type_label": "Purchase",
-   "txn_date": "2026-07-14",
-   "notification_date": null,
-   "amount_low": 500001,
-   "amount_high": 1000000,
-   "amount_label": "$500,001 - $1,000,000",
-   "politician": "Sen. David H McCormick",
-   "chamber": "Senate",
-   "state_district": null,
-   "filed_date": "2026-07-29",
-   "doc_id": "19fb5a84-b9f8-4847-841e-84c67a0edfe0",
-   "ticker": null,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/19fb5a84-b9f8-4847-841e-84c67a0edfe0/",
-   "asset_type": "Municipal Security"
-  },
-  {
-   "owner": "Spouse",
-   "asset_raw": "GS Managed Structured Note Strategy MSCI EAFE Linked Note",
-   "txn_type": "P",
-   "txn_type_label": "Purchase",
-   "txn_date": "2026-07-14",
-   "notification_date": null,
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "amount_label": "$100,001 - $250,000",
-   "politician": "Sen. David H McCormick",
-   "chamber": "Senate",
-   "state_district": null,
-   "filed_date": "2026-07-29",
-   "doc_id": "19fb5a84-b9f8-4847-841e-84c67a0edfe0",
-   "ticker": null,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/19fb5a84-b9f8-4847-841e-84c67a0edfe0/",
    "asset_type": "Stock"
   }
  ]

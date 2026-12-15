@@ -305,12 +305,6 @@
 "sic": "7990",
 "industry": "Services-Miscellaneous Amusement & Recreation"
 },
-"DUK": {
-"name": "Duke Energy CORP",
-"sector": "Utilities",
-"sic": "4931",
-"industry": "Electric & Other Services Combined"
-},
 "ETN": {
 "name": "Eaton Corp plc",
 "sector": "Industrials",
@@ -328,5 +322,557 @@
 "sector": "Healthcare",
 "sic": "3844",
 "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
+},
+"GIS": {
+"name": "GENERAL MILLS INC",
+"sector": "Consumer Defensive",
+"sic": "2040",
+"industry": "Grain Mill Products"
+},
+"AAL": {
+"name": "American Airlines Group Inc.",
+"sector": "Industrials",
+"sic": "4512",
+"industry": "Air Transportation, Scheduled"
+},
+"ABBV": {
+"name": "AbbVie Inc.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"ADBE": {
+"name": "ADOBE INC.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"AI": {
+"name": "C3.ai, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"AMC": {
+"name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+"sector": "Communication Services",
+"sic": "7830",
+"industry": "Services-Motion Picture Theaters"
+},
+"ARM": {
+"name": "ARM HOLDINGS PLC /UK",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"AXP": {
+"name": "AMERICAN EXPRESS CO",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"BA": {
+"name": "BOEING CO",
+"sector": "Industrials",
+"sic": "3721",
+"industry": "Aircraft"
+},
+"CAT": {
+"name": "CATERPILLAR INC",
+"sector": "Industrials",
+"sic": "3531",
+"industry": "Construction Machinery & Equip"
+},
+"CCL": {
+"name": "Carnival Corp Ltd.",
+"sector": "Industrials",
+"sic": "4400",
+"industry": "Water Transportation"
+},
+"COIN": {
+"name": "Coinbase Global, Inc.",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"CRM": {
+"name": "Salesforce, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"DAL": {
+"name": "DELTA AIR LINES, INC.",
+"sector": "Industrials",
+"sic": "4512",
+"industry": "Air Transportation, Scheduled"
+},
+"DIA": {
+"name": "SPDR DOW JONES INDUSTRIAL AVERAGE ETF TRUST",
+"sector": null,
+"sic": "",
+"industry": ""
+},
+"DKNG": {
+"name": "DraftKings Inc.",
+"sector": "Consumer Cyclical",
+"sic": "7990",
+"industry": "Services-Miscellaneous Amusement & Recreation"
+},
+"F": {
+"name": "FORD MOTOR CO",
+"sector": "Industrials",
+"sic": "3711",
+"industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"GLD": {
+"name": "SPDR GOLD TRUST",
+"sector": "Financial Services",
+"sic": "6221",
+"industry": "Commodity Contracts Brokers & Dealers"
+},
+"GME": {
+"name": "GameStop Corp.",
+"sector": "Consumer Cyclical",
+"sic": "5734",
+"industry": "Retail-Computer & Computer Software Stores"
+},
+"GOOGL": {
+"name": "Alphabet Inc.",
+"sector": "Communication Services",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
+"GS": {
+"name": "GOLDMAN SACHS GROUP INC",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"HD": {
+"name": "HOME DEPOT, INC.",
+"sector": "Consumer Cyclical",
+"sic": "5211",
+"industry": "Retail-Lumber & Other Building Materials Dealers"
+},
+"HONA": {
+"name": "Honeywell Aerospace Inc.",
+"sector": "Industrials",
+"sic": "3724",
+"industry": "Aircraft Engines & Engine Parts"
+},
+"HOOD": {
+"name": "Robinhood Markets, Inc.",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"IBKR": {
+"name": "Interactive Brokers Group, Inc.",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"IBM": {
+"name": "INTERNATIONAL BUSINESS MACHINES CORP",
+"sector": "Technology",
+"sic": "3570",
+"industry": "Computer & office Equipment"
+},
+"INTC": {
+"name": "INTEL CORP",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"IONQ": {
+"name": "IonQ, Inc.",
+"sector": "Technology",
+"sic": "7373",
+"industry": "Services-Computer Integrated Systems Design"
+},
+"ISRG": {
+"name": "INTUITIVE SURGICAL INC",
+"sector": "Healthcare",
+"sic": "3842",
+"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+},
+"JNJ": {
+"name": "JOHNSON & JOHNSON",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"JPM": {
+"name": "JPMORGAN CHASE & CO",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
+"KO": {
+"name": "COCA COLA CO",
+"sector": "Consumer Defensive",
+"sic": "2080",
+"industry": "Beverages"
+},
+"KR": {
+"name": "KROGER CO",
+"sector": "Consumer Cyclical",
+"sic": "5411",
+"industry": "Retail-Grocery Stores"
+},
+"LCID": {
+"name": "Lucid Group, Inc.",
+"sector": "Industrials",
+"sic": "3711",
+"industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"LITE": {
+"name": "Lumentum Holdings Inc.",
+"sector": "Technology",
+"sic": "3669",
+"industry": "Communications Equipment, NEC"
+},
+"LLY": {
+"name": "ELI LILLY & Co",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"LNTH": {
+"name": "Lantheus Holdings, Inc.",
+"sector": "Healthcare",
+"sic": "2835",
+"industry": "In Vitro & In Vivo Diagnostic Substances"
+},
+"LOW": {
+"name": "LOWES COMPANIES INC",
+"sector": "Consumer Cyclical",
+"sic": "5211",
+"industry": "Retail-Lumber & Other Building Materials Dealers"
+},
+"LRCX": {
+"name": "LAM RESEARCH CORP",
+"sector": "Industrials",
+"sic": "3559",
+"industry": "Special Industry Machinery, NEC"
+},
+"LYB": {
+"name": "LyondellBasell Industries N.V.",
+"sector": "Basic Materials",
+"sic": "2860",
+"industry": "Industrial Organic Chemicals"
+},
+"MA": {
+"name": "Mastercard Inc",
+"sector": "Financial Services",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
+"MARA": {
+"name": "MARA Holdings, Inc.",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"MCD": {
+"name": "MCDONALDS CORP",
+"sector": "Consumer Cyclical",
+"sic": "5812",
+"industry": "Retail-Eating  Places"
+},
+"MDLZ": {
+"name": "Mondelez International, Inc.",
+"sector": "Consumer Defensive",
+"sic": "2000",
+"industry": "Food and Kindred Products"
+},
+"META": {
+"name": "Meta Platforms, Inc.",
+"sector": "Communication Services",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
+"MMM": {
+"name": "3M CO",
+"sector": "Healthcare",
+"sic": "3841",
+"industry": "Surgical & Medical Instruments & Apparatus"
+},
+"MRK": {
+"name": "Merck & Co., Inc.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"MRVL": {
+"name": "Marvell Technology, Inc.",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"MS": {
+"name": "MORGAN STANLEY",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"MSFT": {
+"name": "MICROSOFT CORP",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"MSTR": {
+"name": "Strategy Inc",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"MU": {
+"name": "MICRON TECHNOLOGY INC",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"NFLX": {
+"name": "NETFLIX INC",
+"sector": "Communication Services",
+"sic": "7841",
+"industry": "Services-Video Tape Rental"
+},
+"NIO": {
+"name": "NIO Inc.",
+"sector": "Industrials",
+"sic": "3711",
+"industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"NKE": {
+"name": "NIKE, Inc.",
+"sector": "Basic Materials",
+"sic": "3021",
+"industry": "Rubber & Plastics Footwear"
+},
+"NOW": {
+"name": "ServiceNow, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"NVDA": {
+"name": "NVIDIA CORP",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"O": {
+"name": "REALTY INCOME CORP",
+"sector": "Financial Services",
+"sic": "6798",
+"industry": "Real Estate Investment Trusts"
+},
+"ORCL": {
+"name": "ORACLE CORP",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"PEP": {
+"name": "PEPSICO INC",
+"sector": "Consumer Defensive",
+"sic": "2080",
+"industry": "Beverages"
+},
+"PFE": {
+"name": "PFIZER INC",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"PG": {
+"name": "PROCTER & GAMBLE Co",
+"sector": "Consumer Defensive",
+"sic": "2840",
+"industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+},
+"PLD": {
+"name": "Prologis, Inc.",
+"sector": "Financial Services",
+"sic": "6798",
+"industry": "Real Estate Investment Trusts"
+},
+"PLTR": {
+"name": "Palantir Technologies Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"PYPL": {
+"name": "PayPal Holdings, Inc.",
+"sector": "Financial Services",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
+"QBTS": {
+"name": "D-Wave Quantum Inc.",
+"sector": "Technology",
+"sic": "7374",
+"industry": "Services-Computer Processing & Data Preparation"
+},
+"QCOM": {
+"name": "QUALCOMM INC/DE",
+"sector": "Technology",
+"sic": "3663",
+"industry": "Radio & Tv Broadcasting & Communications Equipment"
+},
+"RBLX": {
+"name": "Roblox Corp",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"RGTI": {
+"name": "Rigetti Computing, Inc.",
+"sector": "Technology",
+"sic": "7371",
+"industry": "Services-Computer Programming Services"
+},
+"RIOT": {
+"name": "Riot Platforms, Inc.",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"RIVN": {
+"name": "Rivian Automotive, Inc. / DE",
+"sector": "Industrials",
+"sic": "3711",
+"industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"ROK": {
+"name": "ROCKWELL AUTOMATION, INC",
+"sector": "Industrials",
+"sic": "3829",
+"industry": "Measuring & Controlling Devices, NEC"
+},
+"SHOP": {
+"name": "SHOPIFY INC.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"SLV": {
+"name": "iShares Silver Trust",
+"sector": "Financial Services",
+"sic": "6221",
+"industry": "Commodity Contracts Brokers & Dealers"
+},
+"SMCI": {
+"name": "Super Micro Computer, Inc.",
+"sector": "Technology",
+"sic": "3571",
+"industry": "Electronic Computers"
+},
+"SNAP": {
+"name": "Snap Inc",
+"sector": "Technology",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
+"SNOW": {
+"name": "Snowflake Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
+"SOFI": {
+"name": "SoFi Technologies, Inc.",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
+"SPY": {
+"name": "SPDR S&P 500 ETF TRUST",
+"sector": null,
+"sic": "",
+"industry": ""
+},
+"STLN": {
+"name": "Starling Oncology, Inc.",
+"sector": "Healthcare",
+"sic": "8011",
+"industry": "Services-Offices & Clinics of  Doctors of  Medicine"
+},
+"T": {
+"name": "AT&T INC.",
+"sector": "Communication Services",
+"sic": "4813",
+"industry": "Telephone Communications (No Radiotelephone)"
+},
+"TMO": {
+"name": "THERMO FISHER SCIENTIFIC INC.",
+"sector": "Industrials",
+"sic": "3829",
+"industry": "Measuring & Controlling Devices, NEC"
+},
+"TSLA": {
+"name": "Tesla, Inc.",
+"sector": "Industrials",
+"sic": "3711",
+"industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"TXN": {
+"name": "TEXAS INSTRUMENTS INC",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"UBER": {
+"name": "Uber Technologies, Inc",
+"sector": "Industrials",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
+"USO": {
+"name": "United States Oil Fund, LP",
+"sector": "Financial Services",
+"sic": "6221",
+"industry": "Commodity Contracts Brokers & Dealers"
+},
+"UVXY": {
+"name": "ProShares Trust II",
+"sector": "Financial Services",
+"sic": "6221",
+"industry": "Commodity Contracts Brokers & Dealers"
+},
+"V": {
+"name": "VISA INC.",
+"sector": "Financial Services",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
+"VXX": {
+"name": "BARCLAYS BANK PLC",
+"sector": "Financial Services",
+"sic": "6029",
+"industry": "Commercial Banks, NEC"
+},
+"VZ": {
+"name": "VERIZON COMMUNICATIONS INC",
+"sector": "Communication Services",
+"sic": "4813",
+"industry": "Telephone Communications (No Radiotelephone)"
+},
+"WMB": {
+"name": "WILLIAMS COMPANIES, INC.",
+"sector": "Energy",
+"sic": "4922",
+"industry": "Natural Gas Transmission"
+},
+"ZTS": {
+"name": "Zoetis Inc.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
 }
 }

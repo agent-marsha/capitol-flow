@@ -3048,5 +3048,311 @@
 "industry": "Household & Personal Products",
 "sic": "2844",
 "source": "sec+yahoo"
+},
+"ALKT": {
+"ticker": "ALKT",
+"name": "Alkami Technology, Inc.",
+"description": "Alkami Technology, Inc. provides a cloud-based digital sales and service platform for financial institutions in the United States.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"ANET": {
+"ticker": "ANET",
+"name": "Arista Networks, Inc.",
+"description": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific.",
+"sector": "Technology",
+"industry": "Computer Hardware",
+"sic": "3576",
+"source": "sec+yahoo"
+},
+"AZTA": {
+"ticker": "AZTA",
+"name": "Azenta, Inc.",
+"description": "Azenta, Inc. provides biological and chemical compound sample exploration and management solutions for the life sciences industry in the United States, China, the United Kingdom, rest of Europe, the Asia Pacific, and internationally.",
+"sector": "Healthcare",
+"industry": "Medical Instruments & Supplies",
+"sic": "3559",
+"source": "sec+yahoo"
+},
+"BE": {
+"ticker": "BE",
+"name": "Bloom Energy Corporation",
+"description": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally.",
+"sector": "Industrials",
+"industry": "Electrical Equipment & Parts",
+"sic": "3620",
+"source": "sec+yahoo"
+},
+"BOOT": {
+"ticker": "BOOT",
+"name": "Boot Barn Holdings, Inc.",
+"description": "Boot Barn Holdings, Inc. operates specialty retail stores in the United States and internationally. The company's lifestyle retail chain engages in the sale of western and work-related footwear, apparel and accessories for men, women, and kids.",
+"sector": "Consumer Cyclical",
+"industry": "Apparel Retail",
+"sic": "5661",
+"source": "sec+yahoo"
+},
+"CBZ": {
+"ticker": "CBZ",
+"name": "CBIZ Inc",
+"description": "CBIZ, Inc. provides financial, insurance, and advisory services in the United States and Canada. It operates through Financial Services, Benefits and Insurance Services, and National Practices segments.",
+"sector": "Industrials",
+"industry": "Specialty Business Services",
+"sic": null,
+"source": "yahoo"
+},
+"CECO": {
+"ticker": "CECO",
+"name": "CECO Environmental Corp.",
+"description": "CECO Environmental Corp. provides critical solutions in industrial air quality, industrial water treatment, and energy transition solutions in the United States, the United Kingdom, the Netherlands, China, and internationally.",
+"sector": "Industrials",
+"industry": "Pollution & Treatment Controls",
+"sic": "3564",
+"source": "sec+yahoo"
+},
+"CHGCF": {
+"ticker": "CHGCF",
+"name": "Chugai Pharmaceutical Co., Ltd.",
+"description": "Chugai Pharmaceutical Co., Ltd., together with its subsidiaries, engages in the research, development, manufacture, sale, importation, and exportation of pharmaceuticals in Japan and internationally.",
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - General",
+"sic": null,
+"source": "yahoo"
+},
+"COMP": {
+"ticker": "COMP",
+"name": "Compass, Inc.",
+"description": "Compass, Inc. provides an end-to-end technology platform for residential real estate in the United States.",
+"sector": "Real Estate",
+"industry": "Real Estate Services",
+"sic": "6531",
+"source": "sec+yahoo"
+},
+"DB": {
+"ticker": "DB",
+"name": "Deutsche Bank Aktiengesellschaft",
+"description": "Deutsche Bank Aktiengesellschaft, a stock corporation, provides corporate and investment banking, private clients, and asset management products and services in Germany, the United Kingdom, the rest of Europe, the Americas, the Asia-Pacific, the Middle East, and Africa.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6022",
+"source": "sec+yahoo"
+},
+"DELL": {
+"ticker": "DELL",
+"name": "Dell Technologies Inc.",
+"description": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and internationally.",
+"sector": "Technology",
+"industry": "Computer Hardware",
+"sic": "3571",
+"source": "sec+yahoo"
+},
+"DSGX": {
+"ticker": "DSGX",
+"name": "The Descartes Systems Group Inc.",
+"description": "The Descartes Systems Group Inc. provides global logistics technology solutions in the United States, Europe, the Middle East, Africa, Canada, and the Asia Pacific. Its Logistics Technology platform offers a range of modular, interoperable web and wireless logistics management solutions.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"ENPH": {
+"ticker": "ENPH",
+"name": "Enphase Energy, Inc.",
+"description": "Enphase Energy, Inc., together with its subsidiaries, designs, develops, manufactures, and sells home energy solutions for the solar photovoltaic industry in the United States and internationally.",
+"sector": "Technology",
+"industry": "Solar",
+"sic": "3674",
+"source": "sec+yahoo"
+},
+"FDS": {
+"ticker": "FDS",
+"name": "FactSet Research Systems Inc.",
+"description": "FactSet Research Systems Inc., together with its subsidiaries, operates as a global data and artificial intelligence solutions provider for the financial markets in the Americas, Europe, the Middle East, Africa, and Asia Pacific.",
+"sector": "Financial Services",
+"industry": "Financial Data & Stock Exchanges",
+"sic": "7370",
+"source": "sec+yahoo"
+},
+"FINMF": {
+"ticker": "FINMF",
+"name": "Leonardo S.p.a.",
+"description": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": null,
+"source": "yahoo"
+},
+"HZN": {
+"ticker": "HZN",
+"name": "Bright Horizon Energy Corporation",
+"description": "Bright Horizon Energy Corporation, through its subsidiaries, operates as an electric and natural gas utility company in the United States. It operates through the Electric Utilities and Gas Utilities segments.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Gas",
+"sic": "4911",
+"source": "sec+yahoo"
+},
+"IP": {
+"ticker": "IP",
+"name": "International Paper Company",
+"description": "International Paper Company produces and sells renewable fiber-based packaging in North America, Latin America, Europe, South America, and North Africa. It operates through two segments, Packaging Solutions North America and Packaging Solutions EMEA.",
+"sector": "Consumer Cyclical",
+"industry": "Packaging & Containers",
+"sic": "2621",
+"source": "sec+yahoo"
+},
+"KMX": {
+"ticker": "KMX",
+"name": "CarMax, Inc.",
+"description": "CarMax, Inc., through its subsidiaries, operates as a retailer of used vehicles and related products in the United States. The company operates in two segments: CarMax Sales Operations and CarMax Auto Finance.",
+"sector": "Consumer Cyclical",
+"industry": "Auto & Truck Dealerships",
+"sic": "5500",
+"source": "sec+yahoo"
+},
+"MOS": {
+"ticker": "MOS",
+"name": "The Mosaic Company",
+"description": "The Mosaic Company, through its subsidiaries, produces and markets concentrated phosphate and potash crop nutrients. It operates in three segments: Phosphates, Potash, and Mosaic Fertilizantes.",
+"sector": "Basic Materials",
+"industry": "Agricultural Inputs",
+"sic": "2870",
+"source": "sec+yahoo"
+},
+"NEO": {
+"ticker": "NEO",
+"name": "NeoGenomics, Inc.",
+"description": "NeoGenomics, Inc. operates a network of cancer-focused testing laboratories in the United States and the United Kingdom. The company offers testing services to hospitals, academic centers, pathologists, oncologists, clinicians, pharmaceutical companies, and clinical laboratories.",
+"sector": "Healthcare",
+"industry": "Diagnostics & Research",
+"sic": "8734",
+"source": "sec+yahoo"
+},
+"NHI": {
+"ticker": "NHI",
+"name": "National Health Investors, Inc.",
+"description": "National Health Investors, Inc. is a self-managed real estate investment trust (REIT). The Company owns, leases, operates and finances the development of high-quality real estate properties in the United States, focusing on senior housing communities and medical facilities.",
+"sector": "Real Estate",
+"industry": "REIT - Healthcare Facilities",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"NWS": {
+"ticker": "NWS",
+"name": "News Corporation",
+"description": "News Corporation, a media and information services company, creates and distributes authoritative and engaging content, and other products and services for consumers and businesses in the United States, Canada, Europe, Australasia, and internationally.",
+"sector": "Communication Services",
+"industry": "Entertainment",
+"sic": "2711",
+"source": "sec+yahoo"
+},
+"PBT": {
+"ticker": "PBT",
+"name": "PBT Land and Minerals, Inc.",
+"description": "PBT Land and Minerals, Inc. holds royalty interests in various oil and gas properties in the United States. It owns approximately 111,000 net royalty acres and 68,000 surface acres in the Central Basin Platform of the Permian Basin.",
+"sector": "Energy",
+"industry": "Oil & Gas Midstream",
+"sic": "6792",
+"source": "sec+yahoo"
+},
+"PWR": {
+"ticker": "PWR",
+"name": "Quanta Services, Inc.",
+"description": "Quanta Services, Inc. offers infrastructure solutions for the electric and gas utility, power generation, load center, manufacturing, communications, pipeline, and energy industries.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "1731",
+"source": "sec+yahoo"
+},
+"SHAK": {
+"ticker": "SHAK",
+"name": "Shake Shack Inc.",
+"description": "Shake Shack Inc. owns, operates, and licenses Shake Shack restaurants (Shacks) in the United States and internationally. It offers burger, chicken, hot dogs, crinkle cut fries, shakes, frozen custard, beer, wine, and other products.",
+"sector": "Consumer Cyclical",
+"industry": "Restaurants",
+"sic": "5810",
+"source": "sec+yahoo"
+},
+"SKYD": {
+"ticker": "SKYD",
+"name": "Skydance Corporation",
+"description": "Skydance Corporation operates as a media and entertainment company worldwide. It operates in three segments: Studios, Direct-to-Consumer, and TV Media.",
+"sector": "Communication Services",
+"industry": "Entertainment",
+"sic": "4833",
+"source": "sec+yahoo"
+},
+"SUPN": {
+"ticker": "SUPN",
+"name": "Supernus, Inc.",
+"description": "Supernus, Inc., together with its subsidiaries, engages in the development, manufacture, and sale of buprenorphine-based prescription drugs for the treatment of opioid dependence and related disorders in the United States, Europe, Canada, Australia, and internationally.",
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - Specialty & Generic",
+"sic": "2834",
+"source": "sec+yahoo"
+},
+"TDY": {
+"ticker": "TDY",
+"name": "Teledyne Technologies Incorporated",
+"description": "Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets in the United States, Europe, Asia, and internationally.",
+"sector": "Technology",
+"industry": "Scientific & Technical Instruments",
+"sic": "3812",
+"source": "sec+yahoo"
+},
+"TTWO": {
+"ticker": "TTWO",
+"name": "Take-Two Interactive Software, Inc.",
+"description": "Take-Two Interactive Software, Inc. develops, publishes, and markets interactive entertainment solutions for consumers worldwide.",
+"sector": "Communication Services",
+"industry": "Electronic Gaming & Multimedia",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"UFPI": {
+"ticker": "UFPI",
+"name": "UFP Industries, Inc.",
+"description": "UFP Industries, Inc., together with its subsidiaries, designs, manufactures, and supplies wood and non-wood composites, and other materials in the United States and internationally. It operates through three segments: Retail, Construction, and Packaging.",
+"sector": "Basic Materials",
+"industry": "Lumber & Wood Production",
+"sic": "2421",
+"source": "sec+yahoo"
+},
+"UTZ": {
+"ticker": "UTZ",
+"name": "Utz Brands Inc",
+"description": "Utz Brands, Inc. manufactures branded salty snacks in the United States.",
+"sector": "Consumer Defensive",
+"industry": "Packaged Foods",
+"sic": null,
+"source": "yahoo"
+},
+"VLTO": {
+"ticker": "VLTO",
+"name": "Veralto Corporation",
+"description": "Veralto Corporation provides water analytics, water treatment, marking and coding, and packaging and color solutions worldwide. It operates through two segments, Water Quality (WQ) and Product Quality & Innovation (PQI).",
+"sector": "Industrials",
+"industry": "Pollution & Treatment Controls",
+"sic": "3825",
+"source": "sec+yahoo"
+},
+"VRT": {
+"ticker": "VRT",
+"name": "Vertiv Holdings Co",
+"description": "Vertiv Holdings Co designs, manufactures, and services critical digital infrastructure technologies and life cycle services for data centers, communication networks, and commercial and industrial environments in the Americas, the Asia Pacific, Europe, the Middle East, and Africa.",
+"sector": "Industrials",
+"industry": "Electrical Equipment & Parts",
+"sic": "3679",
+"source": "sec+yahoo"
+},
+"WDAY": {
+"ticker": "WDAY",
+"name": "Workday, Inc.",
+"description": "Workday, Inc. provides enterprise cloud applications in the United States and internationally.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7374",
+"source": "sec+yahoo"
 }
 }

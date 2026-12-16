@@ -399,6 +399,16 @@
   "chamber": "House",
   "official_full": "William R. Keating"
  },
+ "Hon. William R. Timmons IV": {
+  "bioguide": "T000480",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/T000480.jpg",
+  "state": "SC",
+  "state_name": "South Carolina",
+  "party": "Republican",
+  "district": 4,
+  "chamber": "House",
+  "official_full": "William R. Timmons IV"
+ },
  "Sen. A. Mitchell McConnell, Jr.": {
   "bioguide": "M000355",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M000355.jpg",

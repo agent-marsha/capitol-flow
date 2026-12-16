@@ -173,6 +173,12 @@
 "sic": "2911",
 "industry": "Petroleum Refining"
 },
+"C": {
+"name": "CITIGROUP INC",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
 "CACI": {
 "name": "CACI INTERNATIONAL INC /DE/",
 "sector": "Technology",
@@ -323,12 +329,6 @@
 "sic": "3844",
 "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
 },
-"GIS": {
-"name": "GENERAL MILLS INC",
-"sector": "Consumer Defensive",
-"sic": "2040",
-"industry": "Grain Mill Products"
-},
 "AAL": {
 "name": "American Airlines Group Inc.",
 "sector": "Industrials",
@@ -424,6 +424,12 @@
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"GIS": {
+"name": "GENERAL MILLS INC",
+"sector": "Consumer Defensive",
+"sic": "2040",
+"industry": "Grain Mill Products"
 },
 "GLD": {
 "name": "SPDR GOLD TRUST",

@@ -3039,5 +3039,14 @@
 "industry": "Asset Management",
 "sic": "6022",
 "source": "sec+yahoo"
+},
+"ELF": {
+"ticker": "ELF",
+"name": "e.l.f. Beauty, Inc.",
+"description": "e.l.f. Beauty, Inc., a beauty company, provides cosmetics and skin care products worldwide.",
+"sector": "Consumer Defensive",
+"industry": "Household & Personal Products",
+"sic": "2844",
+"source": "sec+yahoo"
 }
 }

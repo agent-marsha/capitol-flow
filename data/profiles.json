@@ -539,12 +539,6 @@
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
 },
-"LNTH": {
-"name": "Lantheus Holdings, Inc.",
-"sector": "Healthcare",
-"sic": "2835",
-"industry": "In Vitro & In Vivo Diagnostic Substances"
-},
 "LOW": {
 "name": "LOWES COMPANIES INC",
 "sector": "Consumer Cyclical",
@@ -748,12 +742,6 @@
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
-},
-"ROK": {
-"name": "ROCKWELL AUTOMATION, INC",
-"sector": "Industrials",
-"sic": "3829",
-"industry": "Measuring & Controlling Devices, NEC"
 },
 "SHOP": {
 "name": "SHOPIFY INC.",

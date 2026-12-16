@@ -159,16 +159,6 @@
   "chamber": "House",
   "official_full": "Jennifer L. McClellan"
  },
- "Hon. Jodey Arrington": {
-  "bioguide": "A000375",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/A000375.jpg",
-  "state": "TX",
-  "state_name": "Texas",
-  "party": "Republican",
-  "district": 19,
-  "chamber": "House",
-  "official_full": "Jodey C. Arrington"
- },
  "Hon. John J Mr McGuire III": {
   "bioguide": "M001239",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001239.jpg",
@@ -308,6 +298,16 @@
   "district": 3,
   "chamber": "House",
   "official_full": "Robert F. Onder, Jr."
+ },
+ "Hon. Rudy C. Yakym III": {
+  "bioguide": "Y000067",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/Y000067.jpg",
+  "state": "IN",
+  "state_name": "Indiana",
+  "party": "Republican",
+  "district": 2,
+  "chamber": "House",
+  "official_full": "Rudy Yakym III"
  },
  "Hon. Sam T. Liccardo": {
   "bioguide": "L000607",

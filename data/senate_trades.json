@@ -1,9 +1,28 @@
 {
- "generated": "2026-12-15T14:36:39.075499Z",
+ "generated": "2026-12-16T13:36:49.794731Z",
  "source": "US Senate \u2014 Periodic Transaction Reports (via matr-co/senate-ptr mirror of efdsearch.senate.gov)",
- "mirror_updated": "2026-12-15T05:00:07+00:00",
- "count": 301,
+ "mirror_updated": "2026-12-16T02:15:33+00:00",
+ "count": 303,
  "transactions": [
+  {
+   "owner": "Spouse",
+   "asset_raw": "Wells Fargo & Company Common Stock (WFC)",
+   "txn_type": "P",
+   "txn_type_label": "Purchase",
+   "txn_date": "2026-12-01",
+   "notification_date": null,
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "amount_label": "$15,001 - $50,000",
+   "politician": "Sen. A. Mitchell McConnell, Jr.",
+   "chamber": "Senate",
+   "state_district": null,
+   "filed_date": "2026-12-15",
+   "doc_id": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "ticker": "WFC",
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+   "asset_type": "Stock"
+  },
   {
    "owner": "Self",
    "asset_raw": "AAPL - Apple Inc. - Common Stock",
@@ -60,6 +79,25 @@
    "ticker": null,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
    "asset_type": "Stock"
+  },
+  {
+   "owner": "Joint",
+   "asset_raw": "Florida State Transportation Revenue Bond",
+   "txn_type": "P",
+   "txn_type_label": "Purchase",
+   "txn_date": "2026-11-25",
+   "notification_date": null,
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "amount_label": "$15,001 - $50,000",
+   "politician": "Sen. Alan Armstrong",
+   "chamber": "Senate",
+   "state_district": null,
+   "filed_date": "2026-12-15",
+   "doc_id": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+   "ticker": null,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+   "asset_type": "Municipal Security"
   },
   {
    "owner": "Spouse",

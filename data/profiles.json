@@ -437,12 +437,6 @@
 "sic": "5734",
 "industry": "Retail-Computer & Computer Software Stores"
 },
-"HONA": {
-"name": "Honeywell Aerospace Inc.",
-"sector": "Industrials",
-"sic": "3724",
-"industry": "Aircraft Engines & Engine Parts"
-},
 "HOOD": {
 "name": "Robinhood Markets, Inc.",
 "sector": "Financial Services",
@@ -550,12 +544,6 @@
 "sector": "Consumer Cyclical",
 "sic": "5812",
 "industry": "Retail-Eating  Places"
-},
-"MDLZ": {
-"name": "Mondelez International, Inc.",
-"sector": "Consumer Defensive",
-"sic": "2000",
-"industry": "Food and Kindred Products"
 },
 "META": {
 "name": "Meta Platforms, Inc.",

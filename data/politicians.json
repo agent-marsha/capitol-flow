@@ -1,14 +1,4 @@
 {
- "Hon. Ann Wagner": {
-  "bioguide": "W000812",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/W000812.jpg",
-  "state": "MO",
-  "state_name": "Missouri",
-  "party": "Republican",
-  "district": 2,
-  "chamber": "House",
-  "official_full": "Ann Wagner"
- },
  "Hon. Byron Donalds": {
   "bioguide": "D000032",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/D000032.jpg",
@@ -79,16 +69,6 @@
   "chamber": "House",
   "official_full": "Debbie Dingell"
  },
- "Hon. Donald Sternoff Beyer Jr": {
-  "bioguide": "B001292",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/B001292.jpg",
-  "state": "VA",
-  "state_name": "Virginia",
-  "party": "Democrat",
-  "district": 8,
-  "chamber": "House",
-  "official_full": "Donald S. Beyer, Jr."
- },
  "Hon. Ed Case": {
   "bioguide": "C001055",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/C001055.jpg",
@@ -108,6 +88,16 @@
   "district": 31,
   "chamber": "House",
   "official_full": "Gilbert Ray Cisneros, Jr."
+ },
+ "Hon. Grace Meng": {
+  "bioguide": "M001188",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001188.jpg",
+  "state": "NY",
+  "state_name": "New York",
+  "party": "Democrat",
+  "district": 6,
+  "chamber": "House",
+  "official_full": "Grace Meng"
  },
  "Hon. Greg Steube": {
   "bioguide": "S001214",
@@ -228,6 +218,16 @@
   "district": 27,
   "chamber": "House",
   "official_full": "Maria Elvira Salazar"
+ },
+ "Hon. Mark Messmer": {
+  "bioguide": "M001233",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001233.jpg",
+  "state": "IN",
+  "state_name": "Indiana",
+  "party": "Republican",
+  "district": 8,
+  "chamber": "House",
+  "official_full": "Mark B. Messmer"
  },
  "Hon. Max Miller": {
   "bioguide": "M001222",

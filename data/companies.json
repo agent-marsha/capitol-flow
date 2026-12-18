@@ -3354,5 +3354,23 @@
 "industry": "Software - Application",
 "sic": "7374",
 "source": "sec+yahoo"
+},
+"LHX": {
+"ticker": "LHX",
+"name": "L3Harris Technologies, Inc.",
+"description": "L3Harris Technologies, Inc. provides mission-critical solutions for government and commercial customers worldwide. It operates through three segments: Space & Mission Systems (SMS), Communications & Spectrum Dominance (CSD), and Missile Solutions (MSL).",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3812",
+"source": "sec+yahoo"
+},
+"SVBT": {
+"ticker": "SVBT",
+"name": "SVB & T Corporation",
+"description": "SVB & T Corporation operates as a financial holding company for Springs Valley Bank & Trust Company, providing banking and financial services to families and businesses in Dubois, Daviess, Gibson, Orange, and surrounding counties in southern Indiana.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": null,
+"source": "yahoo"
 }
 }

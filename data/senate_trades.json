@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T14:36:38.630617Z",
+ "generated": "2026-12-18T13:37:02.786679Z",
  "source": "US Senate \u2014 Periodic Transaction Reports (via matr-co/senate-ptr mirror of efdsearch.senate.gov)",
- "mirror_updated": "2026-12-17T02:21:08+00:00",
- "count": 303,
+ "mirror_updated": "2026-12-18T01:28:38+00:00",
+ "count": 302,
  "transactions": [
   {
    "owner": "Spouse",
@@ -5740,25 +5740,6 @@
    "doc_id": "19fb5a84-b9f8-4847-841e-84c67a0edfe0",
    "ticker": null,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/19fb5a84-b9f8-4847-841e-84c67a0edfe0/",
-   "asset_type": "Stock"
-  },
-  {
-   "owner": "Self",
-   "asset_raw": "Lowe's Companies, Inc. Common Stock (LOW)",
-   "txn_type": "S",
-   "txn_type_label": "Sale (Partial)",
-   "txn_date": "2026-07-20",
-   "notification_date": null,
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_label": "$1,001 - $15,000",
-   "politician": "Sen. Sheldon Whitehouse",
-   "chamber": "Senate",
-   "state_district": null,
-   "filed_date": "2026-08-03",
-   "doc_id": "96db6e64-f7c3-4483-b0aa-af10ba2bdbbd",
-   "ticker": "LOW",
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
    "asset_type": "Stock"
   }
  ]

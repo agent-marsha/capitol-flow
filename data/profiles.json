@@ -41,6 +41,12 @@
 "sic": "3679",
 "industry": "Electronic Components, NEC"
 },
+"AKAM": {
+"name": "AKAMAI TECHNOLOGIES INC",
+"sector": "Industrials",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
+},
 "ALKT": {
 "name": "ALKAMI TECHNOLOGY, INC.",
 "sector": "Technology",
@@ -209,18 +215,6 @@
 "sic": "5661",
 "industry": "Retail-Shoe Stores"
 },
-"BP": {
-"name": "BP PLC",
-"sector": "Energy",
-"sic": "2911",
-"industry": "Petroleum Refining"
-},
-"C": {
-"name": "CITIGROUP INC",
-"sector": "Financial Services",
-"sic": "6021",
-"industry": "National Commercial Banks"
-},
 "CF": {
 "name": "CF Industries Holdings, Inc.",
 "sector": "Basic Materials",
@@ -328,6 +322,12 @@
 "sector": "Consumer Cyclical",
 "sic": "5211",
 "industry": "Retail-Lumber & Other Building Materials Dealers"
+},
+"IBKR": {
+"name": "Interactive Brokers Group, Inc.",
+"sector": "Financial Services",
+"sic": "6211",
+"industry": "Security Brokers, Dealers & Flotation Companies"
 },
 "AAL": {
 "name": "American Airlines Group Inc.",
@@ -439,12 +439,6 @@
 },
 "HOOD": {
 "name": "Robinhood Markets, Inc.",
-"sector": "Financial Services",
-"sic": "6211",
-"industry": "Security Brokers, Dealers & Flotation Companies"
-},
-"IBKR": {
-"name": "Interactive Brokers Group, Inc.",
 "sector": "Financial Services",
 "sic": "6211",
 "industry": "Security Brokers, Dealers & Flotation Companies"

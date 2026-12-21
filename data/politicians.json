@@ -279,16 +279,6 @@
   "chamber": "House",
   "official_full": "Rick W. Allen"
  },
- "Hon. Robert E. Latta": {
-  "bioguide": "L000566",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/L000566.jpg",
-  "state": "OH",
-  "state_name": "Ohio",
-  "party": "Republican",
-  "district": 5,
-  "chamber": "House",
-  "official_full": "Robert E. Latta"
- },
  "Hon. Robert For Onder": {
   "bioguide": "O000177",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/O000177.jpg",
@@ -458,16 +448,6 @@
   "district": null,
   "chamber": "Senate",
   "official_full": "David McCormick"
- },
- "Sen. Gary C Peters": {
-  "bioguide": "P000595",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/P000595.jpg",
-  "state": "MI",
-  "state_name": "Michigan",
-  "party": "Democrat",
-  "district": null,
-  "chamber": "Senate",
-  "official_full": "Gary C. Peters"
  },
  "Sen. James Conley Justice, II": {
   "bioguide": "J000312",

@@ -515,12 +515,6 @@
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
 },
-"LOW": {
-"name": "LOWES COMPANIES INC",
-"sector": "Consumer Cyclical",
-"sic": "5211",
-"industry": "Retail-Lumber & Other Building Materials Dealers"
-},
 "LRCX": {
 "name": "LAM RESEARCH CORP",
 "sector": "Industrials",
@@ -640,6 +634,12 @@
 "sector": "Technology",
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
+},
+"PANW": {
+"name": "Palo Alto Networks Inc",
+"sector": "Technology",
+"sic": "3577",
+"industry": "Computer Peripheral Equipment, NEC"
 },
 "PEP": {
 "name": "PEPSICO INC",

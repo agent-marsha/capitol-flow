@@ -3372,5 +3372,41 @@
 "industry": "Banks - Regional",
 "sic": null,
 "source": "yahoo"
+},
+"AKAM": {
+"ticker": "AKAM",
+"name": "Akamai Technologies, Inc.",
+"description": "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7389",
+"source": "sec+yahoo"
+},
+"MTZ": {
+"ticker": "MTZ",
+"name": "MasTec, Inc.",
+"description": "MasTec, Inc., an infrastructure engineering and construction company, provides engineering, building, installation, maintenance, and upgrade services for communications, energy, utility, and other infrastructure primarily in the United States and Canada.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "1623",
+"source": "sec+yahoo"
+},
+"NVT": {
+"ticker": "NVT",
+"name": "nVent Electric plc",
+"description": "nVent Electric plc designs, manufactures, markets, installs, and services electrical connection and protection solutions in the America, Europe, the Middle East, India, Africa, the Asia Pacific, and internationally. It operates in two segments, Systems Protection and Electrical Connections.",
+"sector": "Industrials",
+"industry": "Electrical Equipment & Parts",
+"sic": "3550",
+"source": "sec+yahoo"
+},
+"TLN": {
+"ticker": "TLN",
+"name": "Talen Energy Corporation",
+"description": "Talen Energy Corporation, an independent power producer and infrastructure company, produces and sells electricity, capacity, and ancillary services into wholesale power markets in the United States.",
+"sector": "Utilities",
+"industry": "Utilities - Independent Power Producers",
+"sic": "4911",
+"source": "sec+yahoo"
 }
 }

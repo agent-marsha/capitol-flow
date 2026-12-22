@@ -35,6 +35,12 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
+"AEE": {
+"name": "AMEREN CORP",
+"sector": "Utilities",
+"sic": "4931",
+"industry": "Electric & Other Services Combined"
+},
 "AEIS": {
 "name": "ADVANCED ENERGY INDUSTRIES INC",
 "sector": "Technology",
@@ -46,6 +52,12 @@
 "sector": "Industrials",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
+},
+"ALB": {
+"name": "ALBEMARLE CORP",
+"sector": "Basic Materials",
+"sic": "2821",
+"industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers"
 },
 "ALKT": {
 "name": "ALKAMI TECHNOLOGY, INC.",
@@ -101,6 +113,12 @@
 "sic": "3576",
 "industry": "Computer Communications Equipment"
 },
+"ANT": {
+"name": "Anthropic, PBC",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "APD": {
 "name": "Air Products & Chemicals, Inc.",
 "sector": "Basic Materials",
@@ -149,6 +167,12 @@
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
 },
+"AXP": {
+"name": "AMERICAN EXPRESS CO",
+"sector": "Financial Services",
+"sic": "6199",
+"industry": "Finance Services"
+},
 "AZN": {
 "name": "ASTRAZENECA PLC",
 "sector": "Healthcare",
@@ -160,12 +184,6 @@
 "sector": "Consumer Cyclical",
 "sic": "5531",
 "industry": "Retail-Auto & Home Supply Stores"
-},
-"AZTA": {
-"name": "Azenta, Inc.",
-"sector": "Industrials",
-"sic": "3559",
-"industry": "Special Industry Machinery, NEC"
 },
 "BAC": {
 "name": "BANK OF AMERICA CORP /DE/",
@@ -185,35 +203,17 @@
 "sic": "3620",
 "industry": "Electrical Industrial Apparatus"
 },
-"BEP": {
-"name": "Brookfield Renewable Partners L.P.",
-"sector": "Utilities",
-"sic": "4911",
-"industry": "Electric Services"
-},
-"BHE": {
-"name": "BENCHMARK ELECTRONICS INC",
-"sector": "Technology",
-"sic": "3672",
-"industry": "Printed Circuit Boards"
-},
-"BJ": {
-"name": "BJ's Wholesale Club Holdings, Inc.",
-"sector": "Consumer Cyclical",
-"sic": "5331",
-"industry": "Retail-Variety Stores"
-},
 "BNS": {
 "name": "BANK OF NOVA SCOTIA",
 "sector": "Financial Services",
 "sic": "6022",
 "industry": "State Commercial Banks"
 },
-"BOOT": {
-"name": "Boot Barn Holdings, Inc.",
-"sector": "Consumer Cyclical",
-"sic": "5661",
-"industry": "Retail-Shoe Stores"
+"CEG": {
+"name": "Constellation Energy Corp",
+"sector": "Utilities",
+"sic": "4911",
+"industry": "Electric Services"
 },
 "CF": {
 "name": "CF Industries Holdings, Inc.",
@@ -262,6 +262,12 @@
 "sector": "Technology",
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
+},
+"DELL": {
+"name": "Dell Technologies Inc.",
+"sector": "Technology",
+"sic": "3571",
+"industry": "Electronic Computers"
 },
 "DSGX": {
 "name": "DESCARTES SYSTEMS GROUP INC",
@@ -358,12 +364,6 @@
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
-},
-"AXP": {
-"name": "AMERICAN EXPRESS CO",
-"sector": "Financial Services",
-"sic": "6199",
-"industry": "Finance Services"
 },
 "BA": {
 "name": "BOEING CO",

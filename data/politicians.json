@@ -19,6 +19,16 @@
   "chamber": "House",
   "official_full": "Carol D. Miller"
  },
+ "Hon. Dan Newhouse": {
+  "bioguide": "N000189",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/N000189.jpg",
+  "state": "WA",
+  "state_name": "Washington",
+  "party": "Republican",
+  "district": 4,
+  "chamber": "House",
+  "official_full": "Dan Newhouse"
+ },
  "Hon. Daniel Goldman": {
   "bioguide": "G000599",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/G000599.jpg",
@@ -158,6 +168,16 @@
   "district": 5,
   "chamber": "House",
   "official_full": "John J. McGuire III"
+ },
+ "Hon. John James": {
+  "bioguide": "J000307",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/J000307.jpg",
+  "state": "MI",
+  "state_name": "Michigan",
+  "party": "Republican",
+  "district": 10,
+  "chamber": "House",
+  "official_full": "John James"
  },
  "Hon. Jonathan Jackson": {
   "bioguide": "J000309",

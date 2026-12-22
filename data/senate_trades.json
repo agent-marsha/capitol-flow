@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T14:36:26.812191Z",
+ "generated": "2026-12-22T13:37:05.426952Z",
  "source": "US Senate \u2014 Periodic Transaction Reports (via matr-co/senate-ptr mirror of efdsearch.senate.gov)",
- "mirror_updated": "2026-12-20T21:31:44+00:00",
- "count": 291,
+ "mirror_updated": "2026-12-21T19:48:02+00:00",
+ "count": 289,
  "transactions": [
   {
    "owner": "Spouse",
@@ -5494,44 +5494,6 @@
    "ticker": null,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/257795ae-e1b2-411d-b562-8fe4c2a4f2a1/",
    "asset_type": "Stock"
-  },
-  {
-   "owner": "Child",
-   "asset_raw": "Freeport McMoran",
-   "txn_type": "S",
-   "txn_type_label": "Sale (Full)",
-   "txn_date": "2026-07-24",
-   "notification_date": null,
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_label": "$1,001 - $15,000",
-   "politician": "Sen. John Fetterman",
-   "chamber": "Senate",
-   "state_district": null,
-   "filed_date": "2026-08-10",
-   "doc_id": "c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
-   "ticker": null,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/c993b04b-6773-47e2-9b61-ab5dfe9e68b1/",
-   "asset_type": "Corporate Bond"
-  },
-  {
-   "owner": "Child",
-   "asset_raw": "Hasbro Inc Note",
-   "txn_type": "S",
-   "txn_type_label": "Sale (Full)",
-   "txn_date": "2026-07-24",
-   "notification_date": null,
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_label": "$1,001 - $15,000",
-   "politician": "Sen. John Fetterman",
-   "chamber": "Senate",
-   "state_district": null,
-   "filed_date": "2026-08-10",
-   "doc_id": "c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
-   "ticker": null,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/c993b04b-6773-47e2-9b61-ab5dfe9e68b1/",
-   "asset_type": "Corporate Bond"
   }
  ]
 }

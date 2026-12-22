@@ -3408,5 +3408,77 @@
 "industry": "Utilities - Independent Power Producers",
 "sic": "4911",
 "source": "sec+yahoo"
+},
+"AEE": {
+"ticker": "AEE",
+"name": "Ameren Corporation",
+"description": "Ameren Corporation, together with its subsidiaries, operates as a public utility holding company in the United States. The company operates through four segments: Ameren Missouri, Ameren Illinois Electric Distribution, Ameren Illinois Natural Gas, and Ameren Transmission.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4931",
+"source": "sec+yahoo"
+},
+"ALB": {
+"ticker": "ALB",
+"name": "Albemarle Corporation",
+"description": "Albemarle Corporation provides energy storage solutions worldwide. It operates through three segments: Energy Storage, Specialties, and Ketjen.",
+"sector": "Basic Materials",
+"industry": "Specialty Chemicals",
+"sic": "2821",
+"source": "sec+yahoo"
+},
+"ANT": {
+"ticker": "ANT",
+"name": "Anthropic, PBC Class A Common Stock",
+"description": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"BKNG": {
+"ticker": "BKNG",
+"name": "Booking Holdings Inc.",
+"description": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally.",
+"sector": "Consumer Cyclical",
+"industry": "Travel Services",
+"sic": "4700",
+"source": "sec+yahoo"
+},
+"BKR": {
+"ticker": "BKR",
+"name": "Baker Hughes Company",
+"description": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain.",
+"sector": "Energy",
+"industry": "Oil & Gas Equipment & Services",
+"sic": "3533",
+"source": "sec+yahoo"
+},
+"EVRG": {
+"ticker": "EVRG",
+"name": "Evergy, Inc.",
+"description": "Evergy, Inc., together with its subsidiaries, engages in the generation, transmission, distribution, and sale of electricity in the United States.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4931",
+"source": "sec+yahoo"
+},
+"GEV": {
+"ticker": "GEV",
+"name": "GE Vernova Inc.",
+"description": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa.",
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"sic": "3600",
+"source": "sec+yahoo"
+},
+"VMRK": {
+"ticker": "VMRK",
+"name": "Vivmark Residential",
+"description": "Vivmark Residential focused on building, buying, and managing high-quality apartment communities across major U.S. metro areas. The company owns or held investments in more than 184,000 rental apartments across premier U.S. markets and over 11,100 apartments under construction.",
+"sector": "Real Estate",
+"industry": "REIT - Residential",
+"sic": "6798",
+"source": "sec+yahoo"
 }
 }

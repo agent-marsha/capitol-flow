@@ -5,29 +5,11 @@
 "sic": "3571",
 "industry": "Electronic Computers"
 },
-"ABT": {
-"name": "ABBOTT LABORATORIES",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
 "ACN": {
 "name": "Accenture plc",
 "sector": "Industrials",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
-},
-"ADBE": {
-"name": "ADOBE INC.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
-"ADI": {
-"name": "ANALOG DEVICES INC",
-"sector": "Technology",
-"sic": "3674",
-"industry": "Semiconductors & Related Devices"
 },
 "ADSK": {
 "name": "Autodesk, Inc.",
@@ -35,41 +17,11 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
-"AEE": {
-"name": "AMEREN CORP",
-"sector": "Utilities",
-"sic": "4931",
-"industry": "Electric & Other Services Combined"
-},
 "AEIS": {
 "name": "ADVANCED ENERGY INDUSTRIES INC",
 "sector": "Technology",
 "sic": "3679",
 "industry": "Electronic Components, NEC"
-},
-"AKAM": {
-"name": "AKAMAI TECHNOLOGIES INC",
-"sector": "Industrials",
-"sic": "7389",
-"industry": "Services-Business Services, NEC"
-},
-"ALB": {
-"name": "ALBEMARLE CORP",
-"sector": "Basic Materials",
-"sic": "2821",
-"industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers"
-},
-"ALKT": {
-"name": "ALKAMI TECHNOLOGY, INC.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
-"ALNY": {
-"name": "ALNYLAM PHARMACEUTICALS, INC.",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
 },
 "AMAT": {
 "name": "APPLIED MATERIALS INC /DE",
@@ -89,18 +41,6 @@
 "sic": "2836",
 "industry": "Biological Products, (No Diagnostic Substances)"
 },
-"AMH": {
-"name": "American Homes 4 Rent",
-"sector": "Financial Services",
-"sic": "6798",
-"industry": "Real Estate Investment Trusts"
-},
-"AMP": {
-"name": "AMERIPRISE FINANCIAL INC",
-"sector": "Financial Services",
-"sic": "6282",
-"industry": "Investment Advice"
-},
 "AMZN": {
 "name": "AMAZON COM INC",
 "sector": "Consumer Cyclical",
@@ -119,23 +59,11 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
-"APD": {
-"name": "Air Products & Chemicals, Inc.",
-"sector": "Basic Materials",
-"sic": "2810",
-"industry": "Industrial Inorganic Chemicals"
-},
 "APP": {
 "name": "AppLovin Corp",
 "sector": "Technology",
 "sic": "7370",
 "industry": "Services-Computer Programming, Data Processing, Etc."
-},
-"APTV": {
-"name": "Aptiv PLC",
-"sector": "Industrials",
-"sic": "3714",
-"industry": "Motor Vehicle Parts & Accessories"
 },
 "ARE": {
 "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
@@ -149,18 +77,6 @@
 "sic": "2836",
 "industry": "Biological Products, (No Diagnostic Substances)"
 },
-"ARMK": {
-"name": "Aramark",
-"sector": "Consumer Cyclical",
-"sic": "5812",
-"industry": "Retail-Eating  Places"
-},
-"ASML": {
-"name": "ASML HOLDING NV",
-"sector": "Industrials",
-"sic": "3559",
-"industry": "Special Industry Machinery, NEC"
-},
 "AVGO": {
 "name": "Broadcom Inc.",
 "sector": "Technology",
@@ -173,17 +89,11 @@
 "sic": "6199",
 "industry": "Finance Services"
 },
-"AZN": {
-"name": "ASTRAZENECA PLC",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
-"AZO": {
-"name": "AUTOZONE INC",
-"sector": "Consumer Cyclical",
-"sic": "5531",
-"industry": "Retail-Auto & Home Supply Stores"
+"BABA": {
+"name": "Alibaba Group Holding Ltd",
+"sector": "Industrials",
+"sic": "7389",
+"industry": "Services-Business Services, NEC"
 },
 "BAC": {
 "name": "BANK OF AMERICA CORP /DE/",
@@ -209,6 +119,12 @@
 "sic": "6022",
 "industry": "State Commercial Banks"
 },
+"CASY": {
+"name": "CASEYS GENERAL STORES INC",
+"sector": "Consumer Cyclical",
+"sic": "5500",
+"industry": "Retail-Auto Dealers & Gasoline Stations"
+},
 "CEG": {
 "name": "Constellation Energy Corp",
 "sector": "Utilities",
@@ -226,6 +142,12 @@
 "sector": "Communication Services",
 "sic": "4841",
 "industry": "Cable & Other Pay Television Services"
+},
+"COF": {
+"name": "CAPITAL ONE FINANCIAL CORP",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
 },
 "COO": {
 "name": "COOPER COMPANIES, INC.",
@@ -311,6 +233,12 @@
 "sic": "2040",
 "industry": "Grain Mill Products"
 },
+"GNRC": {
+"name": "GENERAC HOLDINGS INC.",
+"sector": "Technology",
+"sic": "3621",
+"industry": "Motors & Generators"
+},
 "GOOGL": {
 "name": "Alphabet Inc.",
 "sector": "Communication Services",
@@ -329,11 +257,53 @@
 "sic": "5211",
 "industry": "Retail-Lumber & Other Building Materials Dealers"
 },
+"HONA": {
+"name": "Honeywell Aerospace Inc.",
+"sector": "Industrials",
+"sic": "3724",
+"industry": "Aircraft Engines & Engine Parts"
+},
 "IBKR": {
 "name": "Interactive Brokers Group, Inc.",
 "sector": "Financial Services",
 "sic": "6211",
 "industry": "Security Brokers, Dealers & Flotation Companies"
+},
+"INTC": {
+"name": "INTEL CORP",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
+"ISRG": {
+"name": "INTUITIVE SURGICAL INC",
+"sector": "Healthcare",
+"sic": "3842",
+"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+},
+"JNJ": {
+"name": "JOHNSON & JOHNSON",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"JPM": {
+"name": "JPMORGAN CHASE & CO",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
+"KLAC": {
+"name": "KLA CORP",
+"sector": "Healthcare",
+"sic": "3827",
+"industry": "Optical Instruments & Lenses"
+},
+"KO": {
+"name": "COCA COLA CO",
+"sector": "Consumer Defensive",
+"sic": "2080",
+"industry": "Beverages"
 },
 "AAL": {
 "name": "American Airlines Group Inc.",
@@ -346,6 +316,18 @@
 "sector": "Healthcare",
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
+},
+"ABT": {
+"name": "ABBOTT LABORATORIES",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"ADBE": {
+"name": "ADOBE INC.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
 },
 "AI": {
 "name": "C3.ai, Inc.",
@@ -364,6 +346,12 @@
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
+},
+"ASML": {
+"name": "ASML HOLDING NV",
+"sector": "Industrials",
+"sic": "3559",
+"industry": "Special Industry Machinery, NEC"
 },
 "BA": {
 "name": "BOEING CO",
@@ -449,41 +437,11 @@
 "sic": "3570",
 "industry": "Computer & office Equipment"
 },
-"INTC": {
-"name": "INTEL CORP",
-"sector": "Technology",
-"sic": "3674",
-"industry": "Semiconductors & Related Devices"
-},
 "IONQ": {
 "name": "IonQ, Inc.",
 "sector": "Technology",
 "sic": "7373",
 "industry": "Services-Computer Integrated Systems Design"
-},
-"ISRG": {
-"name": "INTUITIVE SURGICAL INC",
-"sector": "Healthcare",
-"sic": "3842",
-"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
-},
-"JNJ": {
-"name": "JOHNSON & JOHNSON",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
-"JPM": {
-"name": "JPMORGAN CHASE & CO",
-"sector": "Financial Services",
-"sic": "6021",
-"industry": "National Commercial Banks"
-},
-"KO": {
-"name": "COCA COLA CO",
-"sector": "Consumer Defensive",
-"sic": "2080",
-"industry": "Beverages"
 },
 "KR": {
 "name": "KROGER CO",

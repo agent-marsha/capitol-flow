@@ -3480,5 +3480,149 @@
 "industry": "REIT - Residential",
 "sic": "6798",
 "source": "sec+yahoo"
+},
+"BABA": {
+"ticker": "BABA",
+"name": "Alibaba Group Holding Limited",
+"description": "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally.",
+"sector": "Consumer Cyclical",
+"industry": "Internet Retail",
+"sic": "7389",
+"source": "sec+yahoo"
+},
+"CASY": {
+"ticker": "CASY",
+"name": "Casey's General Stores, Inc.",
+"description": "Casey's General Stores, Inc., together with its subsidiaries, operates convenience stores under the Casey's and Casey's General Store names in the United States. Its stores offer pizza, donuts, hot breakfast items, and sandwiches; and beverages, tobacco and nicotine products.",
+"sector": "Consumer Cyclical",
+"industry": "Specialty Retail",
+"sic": "5500",
+"source": "sec+yahoo"
+},
+"COF": {
+"ticker": "COF",
+"name": "Capital One Financial Corporation",
+"description": "Capital One Financial Corporation operates as the financial services holding company for the Capital One, National Association, which engages in the provision of various financial products and services in the United States, Canada, and the United Kingdom.",
+"sector": "Financial Services",
+"industry": "Credit Services",
+"sic": "6021",
+"source": "sec+yahoo"
+},
+"CTAS": {
+"ticker": "CTAS",
+"name": "Cintas Corporation",
+"description": "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments.",
+"sector": "Industrials",
+"industry": "Specialty Business Services",
+"sic": "2320",
+"source": "sec+yahoo"
+},
+"DALCX": {
+"ticker": "DALCX",
+"name": "Dean Mid Cap Value",
+"description": "The fund primarily invests in equity securities of mid cap companies. The fund's managers consider \"mid cap\" companies to be those with market capitalizations similar to companies listed on the Russell MidCap\u00ae Value Index at the time of investment.",
+"sector": null,
+"industry": null,
+"sic": null,
+"source": "yahoo"
+},
+"ECL": {
+"ticker": "ECL",
+"name": "Ecolab Inc.",
+"description": "Ecolab Inc. provides water, hygiene, and infection prevention solutions and services in the United States and internationally. The company operates through four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination, and Global Life Sciences.",
+"sector": "Basic Materials",
+"industry": "Specialty Chemicals",
+"sic": "2840",
+"source": "sec+yahoo"
+},
+"GEM": {
+"ticker": "GEM",
+"name": "Goldman Sachs ActiveBeta Emerging Markets Equity ETF",
+"description": "The fund seeks to achieve its investment objective by investing at least 80% of its assets in securities included in its underlying index, in depositary receipts representing securities included in its underlying index and in underlying stocks in respect of depositary receipts included in its underlying index.",
+"sector": null,
+"industry": null,
+"sic": null,
+"source": "yahoo"
+},
+"GNRC": {
+"ticker": "GNRC",
+"name": "Generac Holdings Inc.",
+"description": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide.",
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"sic": "3621",
+"source": "sec+yahoo"
+},
+"HCA": {
+"ticker": "HCA",
+"name": "HCA Healthcare, Inc.",
+"description": "HCA Healthcare, Inc., through its subsidiaries, provides health care services in the United States.",
+"sector": "Healthcare",
+"industry": "Medical Care Facilities",
+"sic": "8062",
+"source": "sec+yahoo"
+},
+"LUMN": {
+"ticker": "LUMN",
+"name": "Lumen Technologies, Inc.",
+"description": "Lumen Technologies, Inc., a networking company, provides integrated products and services to business and mass customers in the United States and internationally. The company operates in two segments, Business and Mass Markets.",
+"sector": "Communication Services",
+"industry": "Telecom Services",
+"sic": "4813",
+"source": "sec+yahoo"
+},
+"MDY": {
+"ticker": "MDY",
+"name": "State Street SPDR S&P MIDCAP 400 ETF Trust",
+"description": "The Trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index.",
+"sector": null,
+"industry": null,
+"sic": null,
+"source": "yahoo"
+},
+"MNST": {
+"ticker": "MNST",
+"name": "Monster Beverage Corporation",
+"description": "Monster Beverage Corporation, through its subsidiaries, engages in development, marketing, sale, and distribution of energy drink beverages and concentrates in the United States and internationally.",
+"sector": "Consumer Defensive",
+"industry": "Beverages - Non-Alcoholic",
+"sic": "2086",
+"source": "sec+yahoo"
+},
+"MSI": {
+"ticker": "MSI",
+"name": "Motorola Solutions, Inc.",
+"description": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services.",
+"sector": "Technology",
+"industry": "Communication Equipment",
+"sic": "3663",
+"source": "sec+yahoo"
+},
+"RNWGX": {
+"ticker": "RNWGX",
+"name": "American Funds New World R-6",
+"description": "The fund invests primarily in common stocks of companies with significant exposure to developing countries. The securities markets of these countries may be referred to as emerging markets or frontier markets.",
+"sector": null,
+"industry": null,
+"sic": null,
+"source": "yahoo"
+},
+"SEIC": {
+"ticker": "SEIC",
+"name": "SEI Investments Company",
+"description": "SEI Investments Company is a publicly owned asset management holding company.",
+"sector": "Financial Services",
+"industry": "Asset Management",
+"sic": "6211",
+"source": "sec+yahoo"
+},
+"SYY": {
+"ticker": "SYY",
+"name": "Sysco Holdings Corporation",
+"description": "Sysco Holdings Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, entertainment venues, and other foodservice customers.",
+"sector": "Consumer Defensive",
+"industry": "Food Distribution",
+"sic": "5140",
+"source": "sec+yahoo"
 }
 }

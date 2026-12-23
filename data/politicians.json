@@ -59,16 +59,6 @@
   "chamber": "House",
   "official_full": "David J. Taylor"
  },
- "Hon. David Kustoff": {
-  "bioguide": "K000392",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/K000392.jpg",
-  "state": "TN",
-  "state_name": "Tennessee",
-  "party": "Republican",
-  "district": 8,
-  "chamber": "House",
-  "official_full": "David Kustoff"
- },
  "Hon. Debbie Dingell": {
   "bioguide": "D000624",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/D000624.jpg",
@@ -148,6 +138,16 @@
   "district": 2,
   "chamber": "House",
   "official_full": "J. French Hill"
+ },
+ "Hon. Jared Moskowitz": {
+  "bioguide": "M001217",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001217.jpg",
+  "state": "FL",
+  "state_name": "Florida",
+  "party": "Democrat",
+  "district": 23,
+  "chamber": "House",
+  "official_full": "Jared Moskowitz"
  },
  "Hon. Jennifer McClellan": {
   "bioguide": "M001227",

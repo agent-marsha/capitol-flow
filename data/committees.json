@@ -3787,20 +3787,6 @@
     "rank": 9
    }
   ],
-  "B000825": [
-   {
-    "code": "HSII",
-    "sub": null,
-    "title": null,
-    "rank": 10
-   },
-   {
-    "code": "HSGO",
-    "sub": null,
-    "title": null,
-    "rank": 18
-   }
-  ],
   "H001103": [
    {
     "code": "HSII",
@@ -8597,20 +8583,6 @@
     "sub": null,
     "title": null,
     "rank": 15
-   }
-  ],
-  "G000585": [
-   {
-    "code": "HLIG",
-    "sub": null,
-    "title": null,
-    "rank": 9
-   },
-   {
-    "code": "HSWM",
-    "sub": null,
-    "title": null,
-    "rank": 16
    }
   ],
   "F000470": [

@@ -199,16 +199,6 @@
   "chamber": "House",
   "official_full": "Josh Gottheimer"
  },
- "Hon. Julie Johnson": {
-  "bioguide": "J000310",
-  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/J000310.jpg",
-  "state": "TX",
-  "state_name": "Texas",
-  "party": "Democrat",
-  "district": 32,
-  "chamber": "House",
-  "official_full": "Julie Johnson"
- },
  "Hon. Kevin Hern": {
   "bioguide": "H001082",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/H001082.jpg",
@@ -228,6 +218,16 @@
   "district": 37,
   "chamber": "House",
   "official_full": "Lloyd Doggett"
+ },
+ "Hon. Lucia Kay Ms McBath": {
+  "bioguide": "M001208",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/M001208.jpg",
+  "state": "GA",
+  "state_name": "Georgia",
+  "party": "Democrat",
+  "district": 6,
+  "chamber": "House",
+  "official_full": "Lucy McBath"
  },
  "Hon. Maria Elvira Salazar": {
   "bioguide": "S000168",

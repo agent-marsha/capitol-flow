@@ -3624,5 +3624,878 @@
 "industry": "Food Distribution",
 "sic": "5140",
 "source": "sec+yahoo"
+},
+"AEP": {
+"ticker": "AEP",
+"name": "American Electric Power Company, Inc.",
+"description": "American Electric Power Company, Inc., an electric public utility holding company, engages in the generation, transmission, and distribution of electricity for sale to retail and wholesale customers in the United States.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4911",
+"source": "sec+yahoo"
+},
+"AMT": {
+"ticker": "AMT",
+"name": "American Tower Corporation",
+"description": "American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities.",
+"sector": "Real Estate",
+"industry": "REIT - Specialty",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"ANF": {
+"ticker": "ANF",
+"name": "Abercrombie & Fitch Co.",
+"description": "Abercrombie & Fitch Co., through its subsidiaries, operates as an omnichannel retailer in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific.",
+"sector": "Consumer Cyclical",
+"industry": "Apparel Retail",
+"sic": "5651",
+"source": "sec+yahoo"
+},
+"AOS": {
+"ticker": "AOS",
+"name": "A. O. Smith Corporation",
+"description": "A. O.",
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"sic": "3630",
+"source": "sec+yahoo"
+},
+"APG": {
+"ticker": "APG",
+"name": "APi Group Corporation",
+"description": "APi Group Corporation provides fire and life safety, security, elevator and escalator, and specialty services worldwide. It operates in two segments, Safety Services and Specialty Services.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "7340",
+"source": "sec+yahoo"
+},
+"APH": {
+"ticker": "APH",
+"name": "Amphenol Corporation",
+"description": "Amphenol Corporation, together with its subsidiaries, designs, manufactures, and markets electrical, electronic, and fiber optic connectors in the United States, China, and internationally.",
+"sector": "Technology",
+"industry": "Electronic Components",
+"sic": "3678",
+"source": "sec+yahoo"
+},
+"ATI": {
+"ticker": "ATI",
+"name": "ATI Inc.",
+"description": "ATI Inc. produces and sells specialty materials and complex components worldwide. It operates in two segments, High Performance Materials & Components, and Advanced Alloys & Solutions.",
+"sector": "Industrials",
+"industry": "Metal Fabrication",
+"sic": "3317",
+"source": "sec+yahoo"
+},
+"BAYRY": {
+"ticker": "BAYRY",
+"name": "Bayer Aktiengesellschaft",
+"description": "Bayer Aktiengesellschaft operates as a life science company in Europe, the Middle East, Africa, Germany, Switzerland, North America, the United States, the Asia Pacific, China, Latin America, and Brazil. It operates through Pharmaceuticals, Consumer Health, and Crop Science segments.",
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - General",
+"sic": null,
+"source": "yahoo"
+},
+"BMY": {
+"ticker": "BMY",
+"name": "Bristol-Myers Squibb Company",
+"description": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications.",
+"sector": "Healthcare",
+"industry": "Drug Manufacturers - General",
+"sic": "2834",
+"source": "sec+yahoo"
+},
+"BOKF": {
+"ticker": "BOKF",
+"name": "BOK Financial Corporation",
+"description": "BOK Financial Corporation operates as the financial holding company for BOKF, NA that provides various financial products and services in Oklahoma, Texas, New Mexico, Northwest Arkansas, Colorado, Arizona, and Kansas/Missouri.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6021",
+"source": "sec+yahoo"
+},
+"BTI": {
+"ticker": "BTI",
+"name": "British American Tobacco p.l.c.",
+"description": "British American Tobacco p.l.c. provides tobacco and nicotine products to consumers in the United States, Europe, Latin America, Canada, the Asia-Pacific, the Middle East, Central Asia, Caucasus, and Africa.",
+"sector": "Consumer Defensive",
+"industry": "Tobacco",
+"sic": "2111",
+"source": "sec+yahoo"
+},
+"CAH": {
+"ticker": "CAH",
+"name": "Cardinal Health, Inc.",
+"description": "Cardinal Health, Inc. operates as a healthcare services and products company in the United States and internationally. It operates in two segments: Pharmaceutical and Specialty Solutions, and Global Medical Products and Distribution.",
+"sector": "Healthcare",
+"industry": "Medical Distribution",
+"sic": "5122",
+"source": "sec+yahoo"
+},
+"CAVA": {
+"ticker": "CAVA",
+"name": "CAVA Group, Inc.",
+"description": "CAVA Group, Inc. owns and operates a chain of restaurants under the CAVA brand in the United States. It also offers dips, spreads, and dressings through grocery stores.",
+"sector": "Consumer Cyclical",
+"industry": "Restaurants",
+"sic": "5812",
+"source": "sec+yahoo"
+},
+"CBRE": {
+"ticker": "CBRE",
+"name": "CBRE Group, Inc.",
+"description": "CBRE Group, Inc. operates as a commercial real estate services and investment company in the United States, the United Kingdom, and internationally. The company operates through Advisory Services, Building Operations and Experience, Project Management, and Real Estate Investments segments.",
+"sector": "Real Estate",
+"industry": "Real Estate Services",
+"sic": "6500",
+"source": "sec+yahoo"
+},
+"CDE": {
+"ticker": "CDE",
+"name": "Coeur Mining, Inc.",
+"description": "Coeur Mining, Inc. operates as a gold and silver producer in the United States, Canada, and Mexico. The company operates through Palmarejo, Rochester, Kensington, Wharf, Silvertip, and Las Chispas segments.",
+"sector": "Basic Materials",
+"industry": "Gold",
+"sic": "1040",
+"source": "sec+yahoo"
+},
+"CHRW": {
+"ticker": "CHRW",
+"name": "C.H. Robinson Worldwide, Inc.",
+"description": "C.H. Robinson Worldwide, Inc., together with its subsidiaries, provides freight transportation and related logistics and supply chain services in the United States and internationally.",
+"sector": "Industrials",
+"industry": "Integrated Freight & Logistics",
+"sic": "4731",
+"source": "sec+yahoo"
+},
+"COP": {
+"ticker": "COP",
+"name": "ConocoPhillips",
+"description": "ConocoPhillips explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle East and North Africa; and Asia Pacific.",
+"sector": "Energy",
+"industry": "Oil & Gas E&P",
+"sic": "2911",
+"source": "sec+yahoo"
+},
+"COR": {
+"ticker": "COR",
+"name": "Cencora, Inc.",
+"description": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally. The company's U.S.",
+"sector": "Healthcare",
+"industry": "Medical Distribution",
+"sic": "5122",
+"source": "sec+yahoo"
+},
+"CPRI": {
+"ticker": "CPRI",
+"name": "Capri Holdings Limited",
+"description": "Capri Holdings Limited engages in the design, marketing, distribution, and retail of branded women's and men's apparel, footwear, and accessories in the United States, Canada, Latin America, Europe, the Middle East, Africa, Asia, and the Oceania.",
+"sector": "Consumer Cyclical",
+"industry": "Luxury Goods",
+"sic": "3100",
+"source": "sec+yahoo"
+},
+"CRS": {
+"ticker": "CRS",
+"name": "Carpenter Technology Corporation",
+"description": "Carpenter Technology Corporation manufactures, fabricates, and distributes specialty metals in the United States, Europe, the Asia Pacific, Mexico, Canada, and internationally. It operates in two segments, Specialty Alloys Operations and Performance Engineered Products.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3312",
+"source": "sec+yahoo"
+},
+"CVBF": {
+"ticker": "CVBF",
+"name": "CVB Financial Corp.",
+"description": "CVB Financial Corp. operates as bank holding company for Citizens Business Bank, National Association, a chartered bank that provides banking and financial services to small to mid-sized businesses and individuals.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6022",
+"source": "sec+yahoo"
+},
+"DXCM": {
+"ticker": "DXCM",
+"name": "DexCom, Inc.",
+"description": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally.",
+"sector": "Healthcare",
+"industry": "Medical Devices",
+"sic": "3841",
+"source": "sec+yahoo"
+},
+"ES": {
+"ticker": "ES",
+"name": "Eversource Energy",
+"description": "Eversource Energy, a public utility holding company, engages in the energy delivery business. The company operates through Electric Distribution, Electric Transmission, Natural Gas Distribution, and Water Distribution segments.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4911",
+"source": "sec+yahoo"
+},
+"ESLOY": {
+"ticker": "ESLOY",
+"name": "EssilorLuxottica Soci\u00e9t\u00e9 anonyme",
+"description": "EssilorLuxottica Soci\u00e9t\u00e9 anonyme designs, manufactures, and distributes ophthalmic lenses, frames, sunglasses, and instruments and equipment in North America, the Middle East, Africa, Europe, Latin America, and the Asia-Pacific.",
+"sector": "Healthcare",
+"industry": "Medical Instruments & Supplies",
+"sic": null,
+"source": "yahoo"
+},
+"EWBC": {
+"ticker": "EWBC",
+"name": "East West Bancorp, Inc.",
+"description": "East West Bancorp, Inc. operates as the bank holding company for East West Bank that provides a range of personal and commercial banking services to businesses and individuals in the United States.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6022",
+"source": "sec+yahoo"
+},
+"EXPD": {
+"ticker": "EXPD",
+"name": "Expeditors International of Washington, Inc.",
+"description": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India.",
+"sector": "Industrials",
+"industry": "Integrated Freight & Logistics",
+"sic": "4731",
+"source": "sec+yahoo"
+},
+"EXPE": {
+"ticker": "EXPE",
+"name": "Expedia Group, Inc.",
+"description": "Expedia Group, Inc. operates as an online travel company in the United States and internationally. The company operates through B2C, B2B, and trivago segments.",
+"sector": "Consumer Cyclical",
+"industry": "Travel Services",
+"sic": "4700",
+"source": "sec+yahoo"
+},
+"EXR": {
+"ticker": "EXR",
+"name": "Extra Space Storage Inc.",
+"description": "Extra Space Storage Inc. is a self-administered and self-managed REIT.",
+"sector": "Real Estate",
+"industry": "REIT - Industrial",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"FCX": {
+"ticker": "FCX",
+"name": "Freeport-McMoRan Inc.",
+"description": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals.",
+"sector": "Basic Materials",
+"industry": "Copper",
+"sic": "1000",
+"source": "sec+yahoo"
+},
+"FDXF": {
+"ticker": "FDXF",
+"name": "FedEx Freight Holding Company, Inc.",
+"description": "FedEx Freight Holding Company, Inc. provides less-than-truckload freight transportation services in the United States and internationally.",
+"sector": "Industrials",
+"industry": "Integrated Freight & Logistics",
+"sic": "4513",
+"source": "sec+yahoo"
+},
+"FERG": {
+"ticker": "FERG",
+"name": "Ferguson Enterprises Inc.",
+"description": "Ferguson Enterprises Inc. distributes essential water and air solutions to specialized professional in the United States and Canada.",
+"sector": "Industrials",
+"industry": "Industrial Distribution",
+"sic": "5070",
+"source": "sec+yahoo"
+},
+"FN": {
+"ticker": "FN",
+"name": "Fabrinet",
+"description": "Fabrinet provides optical packaging and precision optical, electro-mechanical, and electronic manufacturing services in North America, the Asia-Pacific, Europe, and internationally.",
+"sector": "Technology",
+"industry": "Electronic Components",
+"sic": "3661",
+"source": "sec+yahoo"
+},
+"FPS": {
+"ticker": "FPS",
+"name": "Forgent Power Solutions, Inc.",
+"description": "Forgent Power Solutions, Inc. engages in the design and manufacture of electrical distribution equipment used in data centers, the power grid, and energy-intensive industrial facilities.",
+"sector": "Industrials",
+"industry": "Electrical Equipment & Parts",
+"sic": "3620",
+"source": "sec+yahoo"
+},
+"GD": {
+"ticker": "GD",
+"name": "General Dynamics Corporation",
+"description": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3730",
+"source": "sec+yahoo"
+},
+"GEN": {
+"ticker": "GEN",
+"name": "Gen Digital Inc.",
+"description": "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The company offers security and performance management, identity protection, and online privacy, as well as technology platforms.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"GFS": {
+"ticker": "GFS",
+"name": "GLOBALFOUNDRIES Inc.",
+"description": "GLOBALFOUNDRIES Inc., a semiconductor foundry, provides range of mainstream wafer fabrication services and technologies in the United States, Europe, the Middle East, Africa, and internationally.",
+"sector": "Technology",
+"industry": "Semiconductors",
+"sic": "3674",
+"source": "sec+yahoo"
+},
+"GLNCY": {
+"ticker": "GLNCY",
+"name": "Glencore plc",
+"description": "Glencore plc engages in the production, refinement, processing, storage, transport, and marketing of metals and minerals, and energy products in the Americas, Europe, Asia, Africa, and Oceania. The company operates in two segments, Marketing Activities and Industrial Activities.",
+"sector": "Basic Materials",
+"industry": "Other Industrial Metals & Mining",
+"sic": null,
+"source": "yahoo"
+},
+"GVA": {
+"ticker": "GVA",
+"name": "Granite Construction Incorporated",
+"description": "Granite Construction Incorporated provides infrastructure solutions for public and private clients in the United States. It operates through Construction and Materials segments.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "1600",
+"source": "sec+yahoo"
+},
+"HPE": {
+"ticker": "HPE",
+"name": "Hewlett Packard Enterprise Company",
+"description": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally.",
+"sector": "Technology",
+"industry": "Communication Equipment",
+"sic": "3570",
+"source": "sec+yahoo"
+},
+"IAG": {
+"ticker": "IAG",
+"name": "IAMGOLD Corporation",
+"description": "IAMGOLD Corporation, through its subsidiaries, operates as a gold producer and developer in Canada and Burkina Faso. The company's flagship project includes C\u00f4t\u00e9 Gold that covers an area of 596 hectares located in the Chester and Yeo Townships, district of sudbury, in northeastern Ontario.",
+"sector": "Basic Materials",
+"industry": "Gold",
+"sic": "1040",
+"source": "sec+yahoo"
+},
+"IMO": {
+"ticker": "IMO",
+"name": "Imperial Oil Limited",
+"description": "Imperial Oil Limited engages in exploration, production, and sale of crude oil and natural gas in Canada. The company operates in three segments: Upstream, Downstream and Chemical segments.",
+"sector": "Energy",
+"industry": "Oil & Gas Integrated",
+"sic": "2911",
+"source": "sec+yahoo"
+},
+"IRM": {
+"ticker": "IRM",
+"name": "Iron Mountain Incorporated",
+"description": "Iron Mountain Incorporated partners with more than 240,000 customers across 61 countries, including approximately 95% of the Fortune 1000. They serve as the trusted guardians of what matters most, helping to unlock what's possible.",
+"sector": "Real Estate",
+"industry": "REIT - Specialty",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"KEY": {
+"ticker": "KEY",
+"name": "KeyCorp",
+"description": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6021",
+"source": "sec+yahoo"
+},
+"KNX": {
+"ticker": "KNX",
+"name": "Knight-Swift Transportation Holdings Inc.",
+"description": "Knight-Swift Transportation Holdings Inc., together with its subsidiaries, operates as a freight transportation company in the United States and Mexico. The company operates through four segments: Truckload, LTL, Logistics, and Intermodal.",
+"sector": "Industrials",
+"industry": "Trucking",
+"sic": "4213",
+"source": "sec+yahoo"
+},
+"KVUE": {
+"ticker": "KVUE",
+"name": "Kenvue Inc",
+"description": "Kenvue Inc. operates as a consumer health company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia-Pacific, and Latin America. It operates in three segments: Self Care, Skin Health and Beauty, and Essential Health.",
+"sector": "Consumer Defensive",
+"industry": "Household & Personal Products",
+"sic": null,
+"source": "yahoo"
+},
+"LAMR": {
+"ticker": "LAMR",
+"name": "Lamar Advertising Company",
+"description": "Lamar Advertising Company is one of the largest outdoor advertising companies in North America, with over 360,000 displays across the United States and Canada.",
+"sector": "Real Estate",
+"industry": "REIT - Specialty",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"LH": {
+"ticker": "LH",
+"name": "Labcorp Holdings Inc.",
+"description": "Labcorp Holdings Inc. provides laboratory services. It operates in Diagnostics Laboratories and Biopharma Laboratory Services segments.",
+"sector": "Healthcare",
+"industry": "Diagnostics & Research",
+"sic": "8071",
+"source": "sec+yahoo"
+},
+"LW": {
+"ticker": "LW",
+"name": "Lamb Weston Holdings, Inc.",
+"description": "Lamb Weston Holdings, Inc. engages in the production, distribution, and marketing of frozen potato products in the United States, Canada, Mexico, and internationally.",
+"sector": "Consumer Defensive",
+"industry": "Packaged Foods",
+"sic": "2030",
+"source": "sec+yahoo"
+},
+"MAR": {
+"ticker": "MAR",
+"name": "Marriott International, Inc.",
+"description": "Marriott International, Inc. engages in the operation, franchising, and licensing of hotel, residential, timeshare, and other lodging properties in the United States, Canada, Europe, the Middle East, Africa, Greater China, the Asia-Pacific, and internationally.",
+"sector": "Consumer Cyclical",
+"industry": "Lodging",
+"sic": "7011",
+"source": "sec+yahoo"
+},
+"MELI": {
+"ticker": "MELI",
+"name": "MercadoLibre, Inc.",
+"description": "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally.",
+"sector": "Consumer Cyclical",
+"industry": "Internet Retail",
+"sic": "7389",
+"source": "sec+yahoo"
+},
+"MLM": {
+"ticker": "MLM",
+"name": "Martin Marietta Materials, Inc.",
+"description": "Martin Marietta Materials, Inc., a natural resource-based building materials company, supplies aggregates and heavy-side building materials to the construction industry in the United States and internationally. It operates through East Group and West Group segments.",
+"sector": "Basic Materials",
+"industry": "Building Materials",
+"sic": "1400",
+"source": "sec+yahoo"
+},
+"MTB": {
+"ticker": "MTB",
+"name": "M&T Bank Corporation",
+"description": "M&T Bank Corporation operates as a bank holding company for Manufacturers and Traders Trust Company and Wilmington Trust, National Association that provides retail and commercial banking products and services in the United States.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6022",
+"source": "sec+yahoo"
+},
+"NRG": {
+"ticker": "NRG",
+"name": "NRG Energy, Inc.",
+"description": "NRG Energy, Inc., together with its subsidiaries, operates as an energy and home services company in the United States and Canada. It operates through the Texas, East, West/Other, Vivint Smart Home, and Corporate Activities segments.",
+"sector": "Utilities",
+"industry": "Utilities - Independent Power Producers",
+"sic": "4911",
+"source": "sec+yahoo"
+},
+"NTRA": {
+"ticker": "NTRA",
+"name": "Natera, Inc.",
+"description": "Natera, Inc., a diagnostics company, engages in the development and commercialization of molecular testing services worldwide.",
+"sector": "Healthcare",
+"industry": "Diagnostics & Research",
+"sic": "8071",
+"source": "sec+yahoo"
+},
+"NXT": {
+"ticker": "NXT",
+"name": "Nextpower Inc.",
+"description": "Nextpower Inc. provides solar and energy technology solutions for utility-scale power plants in the United States and internationally.",
+"sector": "Technology",
+"industry": "Solar",
+"sic": "3674",
+"source": "sec+yahoo"
+},
+"OGE": {
+"ticker": "OGE",
+"name": "OGE Energy Corp.",
+"description": "OGE Energy Corp., through its subsidiaries, generates, transmits, distributes, and sells electric energy in the United States. It owns and operates coal-fired, natural gas-fired, wind-powered, and solar-powered generating assets.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4911",
+"source": "sec+yahoo"
+},
+"OMC": {
+"ticker": "OMC",
+"name": "Omnicom Group Inc.",
+"description": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services.",
+"sector": "Communication Services",
+"industry": "Advertising Agencies",
+"sic": "7311",
+"source": "sec+yahoo"
+},
+"PAYC": {
+"ticker": "PAYC",
+"name": "Paycom Software, Inc.",
+"description": "Paycom Software, Inc. provides cloud-based human capital management (HCM) solution delivered as software-as-a-service for small to mid-sized companies in the United States.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"PCAR": {
+"ticker": "PCAR",
+"name": "PACCAR Inc",
+"description": "PACCAR Inc designs, manufactures, and distributes light, medium, and heavy-duty commercial trucks in the United States, Canada, Australia, Mexico, Europe, Central and South America, and internationally. It operates through three segments: Truck, Parts, and Financial Services.",
+"sector": "Industrials",
+"industry": "Farm & Heavy Construction Machinery",
+"sic": "3711",
+"source": "sec+yahoo"
+},
+"PCG": {
+"ticker": "PCG",
+"name": "PG&E Corporation",
+"description": "PG&E Corporation, through its subsidiary, Pacific Gas and Electric Company, engages in the sale and delivery of electricity and natural gas to customers in northern and central California, the United States.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4931",
+"source": "sec+yahoo"
+},
+"PGR": {
+"ticker": "PGR",
+"name": "The Progressive Corporation",
+"description": "The Progressive Corporation operates as an insurance company in the United States. It writes insurance for personal autos and special lines products, including motorcycles, RVs, and watercraft; and personal residential property insurance for homeowners and renters.",
+"sector": "Financial Services",
+"industry": "Insurance - Property & Casualty",
+"sic": "6331",
+"source": "sec+yahoo"
+},
+"PH": {
+"ticker": "PH",
+"name": "Parker-Hannifin Corporation",
+"description": "Parker-Hannifin Corporation engages in the manufacture and sale of motion and control technologies and systems for aerospace and defense, in-plant and industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration markets in North America, EMEA, Asia Pacific, and Latin America.",
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"sic": "3490",
+"source": "sec+yahoo"
+},
+"PHM": {
+"ticker": "PHM",
+"name": "PulteGroup, Inc.",
+"description": "PulteGroup, Inc., through its subsidiaries, engages in the homebuilding business in the United States.",
+"sector": "Consumer Cyclical",
+"industry": "Residential Construction",
+"sic": "1531",
+"source": "sec+yahoo"
+},
+"PM": {
+"ticker": "PM",
+"name": "Philip Morris International Inc.",
+"description": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches.",
+"sector": "Consumer Defensive",
+"industry": "Tobacco",
+"sic": "2111",
+"source": "sec+yahoo"
+},
+"ROIV": {
+"ticker": "ROIV",
+"name": "Roivant Sciences Ltd.",
+"description": "Roivant Sciences Ltd., a clinical-stage biopharmaceutical company, focuses on the discovery, development, and commercialization of medicines and technologies.",
+"sector": "Healthcare",
+"industry": "Biotechnology",
+"sic": "2834",
+"source": "sec+yahoo"
+},
+"ROST": {
+"ticker": "ROST",
+"name": "Ross Stores, Inc.",
+"description": "Ross Stores, Inc., together with its subsidiaries, operates off-price retail apparel and home fashion stores under the Ross Dress for Less and dd's DISCOUNTS brands in the United States. The company offers designer apparel, accessories, footwear, and home-fashioned products for the entire family.",
+"sector": "Consumer Cyclical",
+"industry": "Apparel Retail",
+"sic": "5651",
+"source": "sec+yahoo"
+},
+"RRX": {
+"ticker": "RRX",
+"name": "Regal Rexnord Corporation",
+"description": "Regal Rexnord Corporation provides sustainable solutions for power, transmit, and control motion products in the North America, Asia, Europe, and internationally. The company operates through Automation & Motion Control, Industrial Powertrain Solutions, and Power Efficiency Solutions.",
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"sic": "3569",
+"source": "sec+yahoo"
+},
+"RTX": {
+"ticker": "RTX",
+"name": "RTX Corporation",
+"description": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": "3724",
+"source": "sec+yahoo"
+},
+"RVMD": {
+"ticker": "RVMD",
+"name": "Revolution Medicines, Inc.",
+"description": "Revolution Medicines, Inc., a clinical-stage precision oncology company, develops novel targeted therapies for RAS-addicted cancers.",
+"sector": "Healthcare",
+"industry": "Biotechnology",
+"sic": "2836",
+"source": "sec+yahoo"
+},
+"RYCEY": {
+"ticker": "RYCEY",
+"name": "Rolls-Royce Holdings plc",
+"description": "Rolls-Royce Holdings plc designs and manages mission-critical power systems in the United Kingdom and internationally. The company operates through three segments: Civil Aerospace, Defence, and Power Systems.",
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"sic": null,
+"source": "yahoo"
+},
+"SANM": {
+"ticker": "SANM",
+"name": "Sanmina Corporation",
+"description": "Sanmina Corporation provides integrated manufacturing solutions, components, products and repair, logistics, and after-market services in the Americas, the Asia Pacific, Europe, the Middle East, and Africa.",
+"sector": "Technology",
+"industry": "Electronic Components",
+"sic": "3672",
+"source": "sec+yahoo"
+},
+"SBAC": {
+"ticker": "SBAC",
+"name": "SBA Communications Corporation",
+"description": "SBA Communications Corporation is a leading independent owner and operator of wireless communications infrastructure including towers, buildings, rooftops, distributed antenna systems (DAS) and small cells.",
+"sector": "Real Estate",
+"industry": "REIT - Specialty",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"SCHW": {
+"ticker": "SCHW",
+"name": "The Charles Schwab Corporation",
+"description": "The Charles Schwab Corporation, together with its subsidiaries, operates as a savings and loan holding company that provides wealth management, securities brokerage, banking, asset management, custody, and financial advisory services in the United States and internationally.",
+"sector": "Financial Services",
+"industry": "Capital Markets",
+"sic": "6211",
+"source": "sec+yahoo"
+},
+"SFM": {
+"ticker": "SFM",
+"name": "Sprouts Farmers Market, Inc.",
+"description": "Sprouts Farmers Market, Inc., together with its subsidiaries, engages in the retailing of fresh, natural, and organic food products in the United States.",
+"sector": "Consumer Defensive",
+"industry": "Grocery Stores",
+"sic": "5411",
+"source": "sec+yahoo"
+},
+"SHEL": {
+"ticker": "SHEL",
+"name": "Shell plc",
+"description": "Shell plc operates as an energy and petrochemical company in Europe, Asia, Oceania, Africa, the United States, and other parts of the Americas. It operates through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, and Renewables and Energy Solutions.",
+"sector": "Energy",
+"industry": "Oil & Gas Integrated",
+"sic": "1311",
+"source": "sec+yahoo"
+},
+"SKHY": {
+"ticker": "SKHY",
+"name": "SK hynix Inc.",
+"description": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally.",
+"sector": "Technology",
+"industry": "Semiconductors",
+"sic": "3674",
+"source": "sec+yahoo"
+},
+"SN": {
+"ticker": "SN",
+"name": "SharkNinja, Inc.",
+"description": "SharkNinja, Inc., a product design and technology company, engages in the provision of various solutions for consumers in the United States, China, and internationally.",
+"sector": "Consumer Cyclical",
+"industry": "Furnishings, Fixtures & Appliances",
+"sic": "3630",
+"source": "sec+yahoo"
+},
+"SNDK": {
+"ticker": "SNDK",
+"name": "Sandisk Corporation",
+"description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally.",
+"sector": "Technology",
+"industry": "Computer Hardware",
+"sic": "3572",
+"source": "sec+yahoo"
+},
+"SNPS": {
+"ticker": "SNPS",
+"name": "Synopsys, Inc.",
+"description": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates through Design Automation and Design IP segments.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"SSNC": {
+"ticker": "SSNC",
+"name": "SS&C Technologies Holdings, Inc.",
+"description": "SS&C Technologies Holdings, Inc., together with its subsidiaries, provides software products and software-enabled services to financial services and healthcare industries in the Americas, Europe, the Middle East, Africa, and Asia Pacific.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"STRL": {
+"ticker": "STRL",
+"name": "Sterling Infrastructure, Inc.",
+"description": "Sterling Infrastructure, Inc. engages in the provision of e-infrastructure, transportation, and building solutions in the United States. It operates through three segments: E-Infrastructure, Transportation, and Building Solutions.",
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"sic": "1600",
+"source": "sec+yahoo"
+},
+"TOST": {
+"ticker": "TOST",
+"name": "Toast, Inc.",
+"description": "Toast, Inc. operates a cloud-based digital technology platform for the restaurant industry in the United States, Ireland, India, and internationally.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7374",
+"source": "sec+yahoo"
+},
+"TWLO": {
+"ticker": "TWLO",
+"name": "Twilio Inc.",
+"description": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"U": {
+"ticker": "U",
+"name": "Unity Software Inc.",
+"description": "Unity Software Inc. operates a platform to develop, deploy, and grow games and interactive experiences for mobile phones, PCs, consoles, and extended reality devices in the United States, China, Hong Kong, Taiwan, Europe, the Middle East, Africa, the Asia Pacific, Canada, and Latin America.",
+"sector": "Technology",
+"industry": "Software - Application",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"UL": {
+"ticker": "UL",
+"name": "Unilever PLC",
+"description": "Unilever PLC operates as a fast-moving consumer goods company in the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments: Beauty & Wellbeing, Personal Care, Home Care, and Foods.",
+"sector": "Consumer Defensive",
+"industry": "Household & Personal Products",
+"sic": "2840",
+"source": "sec+yahoo"
+},
+"USB": {
+"ticker": "USB",
+"name": "U.S. Bancorp",
+"description": "U.S. Bancorp, a financial services holding company, provides various financial services to individuals, businesses, institutional organizations, governmental entities, and other financial institutions in the United States.",
+"sector": "Financial Services",
+"industry": "Banks - Regional",
+"sic": "6021",
+"source": "sec+yahoo"
+},
+"VICI": {
+"ticker": "VICI",
+"name": "VICI Properties Inc.",
+"description": "VICI Properties Inc. is a real estate investment trust that owns one of the largest portfolios of market-leading gaming, hospitality, wellness, entertainment and leisure destinations, including Caesars Palace Las Vegas, MGM Grand and the Venetian Resort Las Vegas.",
+"sector": "Real Estate",
+"industry": "REIT - Diversified",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"VMC": {
+"ticker": "VMC",
+"name": "Vulcan Materials Company",
+"description": "Vulcan Materials Company produces and supplies construction aggregates in the United States. It operates through three segments: Aggregates, Asphalt, and Concrete.",
+"sector": "Basic Materials",
+"industry": "Building Materials",
+"sic": "1400",
+"source": "sec+yahoo"
+},
+"VRSN": {
+"ticker": "VRSN",
+"name": "VeriSign, Inc.",
+"description": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7371",
+"source": "sec+yahoo"
+},
+"VTR": {
+"ticker": "VTR",
+"name": "Ventas, Inc.",
+"description": "Ventas, Inc. is an S&P 500 company enabling exceptional environments that benefit a large and growing aging population. With approximately 1,450 properties in North America and the United Kingdom, Ventas occupies an essential role in the longevity economy.",
+"sector": "Real Estate",
+"industry": "REIT - Healthcare Facilities",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"VYLR": {
+"ticker": "VYLR",
+"name": "Vylor Inc.",
+"description": "Vylor Inc. operates as a seed and genetics company. It delivers a pipeline in the industry's elite germplasm and transformative sciences, such as biotechnology and gene editing.",
+"sector": "Financial Services",
+"industry": "Shell Companies",
+"sic": "0100",
+"source": "sec+yahoo"
+},
+"WAB": {
+"ticker": "WAB",
+"name": "Westinghouse Air Brake Technologies Corporation",
+"description": "Westinghouse Air Brake Technologies Corporation provides locomotives, equipment, systems, and services for the freight rail and passenger transit industries worldwide. It operates in two segments, Freight and Transit.",
+"sector": "Industrials",
+"industry": "Railroads",
+"sic": "3743",
+"source": "sec+yahoo"
+},
+"WELL": {
+"ticker": "WELL",
+"name": "Welltower Inc.",
+"description": "Welltower Inc., an S&P 500 company, is positioned at the center of the silver economy, focusing on rental housing for aging seniors across the United States, United Kingdom, and Canada.",
+"sector": "Real Estate",
+"industry": "REIT - Healthcare Facilities",
+"sic": "6798",
+"source": "sec+yahoo"
+},
+"WST": {
+"ticker": "WST",
+"name": "West Pharmaceutical Services, Inc.",
+"description": "West Pharmaceutical Services, Inc. designs, manufactures, and sells containment and delivery systems for injectable drugs and healthcare products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific.",
+"sector": "Healthcare",
+"industry": "Medical Instruments & Supplies",
+"sic": "3841",
+"source": "sec+yahoo"
+},
+"XEL": {
+"ticker": "XEL",
+"name": "Xcel Energy Inc.",
+"description": "Xcel Energy Inc., through its subsidiaries, operates as an electric and natural gas delivery company in the United States. It operates through Regulated Electric Utility and Regulated Natural Gas Utility segments.",
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"sic": "4931",
+"source": "sec+yahoo"
+},
+"XYZ": {
+"ticker": "XYZ",
+"name": "Block, Inc.",
+"description": "Block, Inc., together with its subsidiaries, builds ecosystems focused on commerce and financial products and services in the United States and internationally. It operates through two segments: Square and Cash App.",
+"sector": "Technology",
+"industry": "Software - Infrastructure",
+"sic": "7372",
+"source": "sec+yahoo"
+},
+"ZBRA": {
+"ticker": "ZBRA",
+"name": "Zebra Technologies Corporation",
+"description": "Zebra Technologies Corporation, together with its subsidiaries, operates in the automatic identification and data capture solutions industry worldwide. It operates in two segments, Connected Frontline, and Asset Visibility and Automation.",
+"sector": "Technology",
+"industry": "Communication Equipment",
+"sic": "3560",
+"source": "sec+yahoo"
 }
 }

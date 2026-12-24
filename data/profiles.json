@@ -317,12 +317,6 @@
 "sic": "2834",
 "industry": "Pharmaceutical Preparations"
 },
-"ABT": {
-"name": "ABBOTT LABORATORIES",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
 "ADBE": {
 "name": "ADOBE INC.",
 "sector": "Technology",
@@ -346,12 +340,6 @@
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
-},
-"ASML": {
-"name": "ASML HOLDING NV",
-"sector": "Industrials",
-"sic": "3559",
-"industry": "Special Industry Machinery, NEC"
 },
 "BA": {
 "name": "BOEING CO",

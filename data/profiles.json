@@ -5,11 +5,23 @@
 "sic": "3571",
 "industry": "Electronic Computers"
 },
+"ABBV": {
+"name": "AbbVie Inc.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
 "ACN": {
 "name": "Accenture plc",
 "sector": "Industrials",
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
+},
+"ADI": {
+"name": "ANALOG DEVICES INC",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
 },
 "ADSK": {
 "name": "Autodesk, Inc.",
@@ -22,6 +34,18 @@
 "sector": "Technology",
 "sic": "3679",
 "industry": "Electronic Components, NEC"
+},
+"ALB": {
+"name": "ALBEMARLE CORP",
+"sector": "Basic Materials",
+"sic": "2821",
+"industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+},
+"ALNY": {
+"name": "ALNYLAM PHARMACEUTICALS, INC.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
 },
 "AMAT": {
 "name": "APPLIED MATERIALS INC /DE",
@@ -53,6 +77,12 @@
 "sic": "3576",
 "industry": "Computer Communications Equipment"
 },
+"ANF": {
+"name": "ABERCROMBIE & FITCH CO /DE/",
+"sector": "Consumer Cyclical",
+"sic": "5651",
+"industry": "Retail-Family Clothing Stores"
+},
 "ANT": {
 "name": "Anthropic, PBC",
 "sector": "Technology",
@@ -65,17 +95,11 @@
 "sic": "7370",
 "industry": "Services-Computer Programming, Data Processing, Etc."
 },
-"ARE": {
-"name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
-"sector": "Financial Services",
-"sic": "6798",
-"industry": "Real Estate Investment Trusts"
-},
-"ARGX": {
-"name": "ARGENX SE",
-"sector": "Healthcare",
-"sic": "2836",
-"industry": "Biological Products, (No Diagnostic Substances)"
+"ASML": {
+"name": "ASML HOLDING NV",
+"sector": "Industrials",
+"sic": "3559",
+"industry": "Special Industry Machinery, NEC"
 },
 "AVGO": {
 "name": "Broadcom Inc.",
@@ -89,6 +113,18 @@
 "sic": "6199",
 "industry": "Finance Services"
 },
+"AZO": {
+"name": "AUTOZONE INC",
+"sector": "Consumer Cyclical",
+"sic": "5531",
+"industry": "Retail-Auto & Home Supply Stores"
+},
+"BA": {
+"name": "BOEING CO",
+"sector": "Industrials",
+"sic": "3721",
+"industry": "Aircraft"
+},
 "BABA": {
 "name": "Alibaba Group Holding Ltd",
 "sector": "Industrials",
@@ -101,23 +137,29 @@
 "sic": "6021",
 "industry": "National Commercial Banks"
 },
-"BBIO": {
-"name": "BridgeBio Pharma, Inc.",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
 "BE": {
 "name": "Bloom Energy Corp",
 "sector": "Technology",
 "sic": "3620",
 "industry": "Electrical Industrial Apparatus"
 },
-"BNS": {
-"name": "BANK OF NOVA SCOTIA",
+"BMY": {
+"name": "BRISTOL MYERS SQUIBB CO",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"BOKF": {
+"name": "BOK FINANCIAL CORP",
 "sector": "Financial Services",
-"sic": "6022",
-"industry": "State Commercial Banks"
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
+"CAH": {
+"name": "CARDINAL HEALTH INC",
+"sector": "Industrials",
+"sic": "5122",
+"industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries"
 },
 "CASY": {
 "name": "CASEYS GENERAL STORES INC",
@@ -125,17 +167,35 @@
 "sic": "5500",
 "industry": "Retail-Auto Dealers & Gasoline Stations"
 },
+"CAT": {
+"name": "CATERPILLAR INC",
+"sector": "Industrials",
+"sic": "3531",
+"industry": "Construction Machinery & Equip"
+},
+"CDNS": {
+"name": "CADENCE DESIGN SYSTEMS INC",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "CEG": {
 "name": "Constellation Energy Corp",
 "sector": "Utilities",
 "sic": "4911",
 "industry": "Electric Services"
 },
-"CF": {
-"name": "CF Industries Holdings, Inc.",
-"sector": "Basic Materials",
-"sic": "2870",
-"industry": "Agricultural Chemicals"
+"CHRW": {
+"name": "C. H. ROBINSON WORLDWIDE, INC.",
+"sector": "Industrials",
+"sic": "4731",
+"industry": "Arrangement of  Transportation of  Freight & Cargo"
+},
+"CIEN": {
+"name": "CIENA CORP",
+"sector": "Technology",
+"sic": "3661",
+"industry": "Telephone & Telegraph Apparatus"
 },
 "CMCSA": {
 "name": "COMCAST CORP",
@@ -143,11 +203,29 @@
 "sic": "4841",
 "industry": "Cable & Other Pay Television Services"
 },
+"CMI": {
+"name": "CUMMINS INC",
+"sector": "Industrials",
+"sic": "3510",
+"industry": "Engines & Turbines"
+},
 "COF": {
 "name": "CAPITAL ONE FINANCIAL CORP",
 "sector": "Financial Services",
 "sic": "6021",
 "industry": "National Commercial Banks"
+},
+"COHR": {
+"name": "COHERENT CORP.",
+"sector": "Healthcare",
+"sic": "3827",
+"industry": "Optical Instruments & Lenses"
+},
+"COMP": {
+"name": "Compass, Inc.",
+"sector": "Real Estate",
+"sic": "6531",
+"industry": "Real Estate Agents & Managers (For Others)"
 },
 "COO": {
 "name": "COOPER COMPANIES, INC.",
@@ -155,17 +233,17 @@
 "sic": "3851",
 "industry": "Ophthalmic Goods"
 },
+"COR": {
+"name": "Cencora, Inc.",
+"sector": "Industrials",
+"sic": "5122",
+"industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+},
 "COST": {
 "name": "COSTCO WHOLESALE CORP /NEW",
 "sector": "Consumer Defensive",
 "sic": "5331",
 "industry": "Retail-Variety Stores"
-},
-"CRWD": {
-"name": "CrowdStrike Holdings, Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
 },
 "CSCO": {
 "name": "CISCO SYSTEMS, INC.",
@@ -179,11 +257,11 @@
 "sic": "5912",
 "industry": "Retail-Drug Stores and Proprietary Stores"
 },
-"DDOG": {
-"name": "Datadog, Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
+"CVX": {
+"name": "CHEVRON CORP",
+"sector": "Energy",
+"sic": "2911",
+"industry": "Petroleum Refining"
 },
 "DELL": {
 "name": "Dell Technologies Inc.",
@@ -191,11 +269,11 @@
 "sic": "3571",
 "industry": "Electronic Computers"
 },
-"DSGX": {
-"name": "DESCARTES SYSTEMS GROUP INC",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
+"DIS": {
+"name": "Walt Disney Co",
+"sector": "Consumer Cyclical",
+"sic": "7990",
+"industry": "Services-Miscellaneous Amusement & Recreation"
 },
 "ETN": {
 "name": "Eaton Corp plc",
@@ -209,23 +287,11 @@
 "sic": "7389",
 "industry": "Services-Business Services, NEC"
 },
-"FOXA": {
-"name": "Fox Corp",
-"sector": "Communication Services",
-"sic": "4833",
-"industry": "Television Broadcasting Stations"
-},
 "FWONK": {
 "name": "Liberty Media Corp",
 "sector": "Communication Services",
 "sic": "4833",
 "industry": "Television Broadcasting Stations"
-},
-"GEHC": {
-"name": "GE HealthCare Technologies Inc.",
-"sector": "Healthcare",
-"sic": "3844",
-"industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
 },
 "GIS": {
 "name": "GENERAL MILLS INC",
@@ -233,11 +299,11 @@
 "sic": "2040",
 "industry": "Grain Mill Products"
 },
-"GNRC": {
-"name": "GENERAC HOLDINGS INC.",
-"sector": "Technology",
-"sic": "3621",
-"industry": "Motors & Generators"
+"GOOG": {
+"name": "Alphabet Inc.",
+"sector": "Communication Services",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
 },
 "GOOGL": {
 "name": "Alphabet Inc.",
@@ -269,53 +335,11 @@
 "sic": "6211",
 "industry": "Security Brokers, Dealers & Flotation Companies"
 },
-"INTC": {
-"name": "INTEL CORP",
-"sector": "Technology",
-"sic": "3674",
-"industry": "Semiconductors & Related Devices"
-},
-"ISRG": {
-"name": "INTUITIVE SURGICAL INC",
-"sector": "Healthcare",
-"sic": "3842",
-"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
-},
-"JNJ": {
-"name": "JOHNSON & JOHNSON",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
-"JPM": {
-"name": "JPMORGAN CHASE & CO",
-"sector": "Financial Services",
-"sic": "6021",
-"industry": "National Commercial Banks"
-},
-"KLAC": {
-"name": "KLA CORP",
-"sector": "Healthcare",
-"sic": "3827",
-"industry": "Optical Instruments & Lenses"
-},
-"KO": {
-"name": "COCA COLA CO",
-"sector": "Consumer Defensive",
-"sic": "2080",
-"industry": "Beverages"
-},
 "AAL": {
 "name": "American Airlines Group Inc.",
 "sector": "Industrials",
 "sic": "4512",
 "industry": "Air Transportation, Scheduled"
-},
-"ABBV": {
-"name": "AbbVie Inc.",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
 },
 "ADBE": {
 "name": "ADOBE INC.",
@@ -341,17 +365,11 @@
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
 },
-"BA": {
-"name": "BOEING CO",
-"sector": "Industrials",
-"sic": "3721",
-"industry": "Aircraft"
-},
-"CAT": {
-"name": "CATERPILLAR INC",
-"sector": "Industrials",
-"sic": "3531",
-"industry": "Construction Machinery & Equip"
+"BBIO": {
+"name": "BridgeBio Pharma, Inc.",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
 },
 "CCL": {
 "name": "Carnival Corp Ltd.",
@@ -371,6 +389,12 @@
 "sic": "7372",
 "industry": "Services-Prepackaged Software"
 },
+"CRWD": {
+"name": "CrowdStrike Holdings, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "DAL": {
 "name": "DELTA AIR LINES, INC.",
 "sector": "Industrials",
@@ -383,12 +407,6 @@
 "sic": "",
 "industry": ""
 },
-"DIS": {
-"name": "Walt Disney Co",
-"sector": "Consumer Cyclical",
-"sic": "7990",
-"industry": "Services-Miscellaneous Amusement & Recreation"
-},
 "DKNG": {
 "name": "DraftKings Inc.",
 "sector": "Consumer Cyclical",
@@ -400,6 +418,12 @@
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
+},
+"GEHC": {
+"name": "GE HealthCare Technologies Inc.",
+"sector": "Healthcare",
+"sic": "3844",
+"industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
 },
 "GLD": {
 "name": "SPDR GOLD TRUST",
@@ -425,11 +449,41 @@
 "sic": "3570",
 "industry": "Computer & office Equipment"
 },
+"INTC": {
+"name": "INTEL CORP",
+"sector": "Technology",
+"sic": "3674",
+"industry": "Semiconductors & Related Devices"
+},
 "IONQ": {
 "name": "IonQ, Inc.",
 "sector": "Technology",
 "sic": "7373",
 "industry": "Services-Computer Integrated Systems Design"
+},
+"ISRG": {
+"name": "INTUITIVE SURGICAL INC",
+"sector": "Healthcare",
+"sic": "3842",
+"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+},
+"JNJ": {
+"name": "JOHNSON & JOHNSON",
+"sector": "Healthcare",
+"sic": "2834",
+"industry": "Pharmaceutical Preparations"
+},
+"JPM": {
+"name": "JPMORGAN CHASE & CO",
+"sector": "Financial Services",
+"sic": "6021",
+"industry": "National Commercial Banks"
+},
+"KO": {
+"name": "COCA COLA CO",
+"sector": "Consumer Defensive",
+"sic": "2080",
+"industry": "Beverages"
 },
 "KR": {
 "name": "KROGER CO",

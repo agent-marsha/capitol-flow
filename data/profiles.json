@@ -365,12 +365,6 @@
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
 },
-"BBIO": {
-"name": "BridgeBio Pharma, Inc.",
-"sector": "Healthcare",
-"sic": "2834",
-"industry": "Pharmaceutical Preparations"
-},
 "CCL": {
 "name": "Carnival Corp Ltd.",
 "sector": "Industrials",
@@ -419,12 +413,6 @@
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
 },
-"GEHC": {
-"name": "GE HealthCare Technologies Inc.",
-"sector": "Healthcare",
-"sic": "3844",
-"industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
-},
 "GLD": {
 "name": "SPDR GOLD TRUST",
 "sector": "Financial Services",
@@ -461,12 +449,6 @@
 "sic": "7373",
 "industry": "Services-Computer Integrated Systems Design"
 },
-"ISRG": {
-"name": "INTUITIVE SURGICAL INC",
-"sector": "Healthcare",
-"sic": "3842",
-"industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
-},
 "JNJ": {
 "name": "JOHNSON & JOHNSON",
 "sector": "Healthcare",
@@ -485,23 +467,11 @@
 "sic": "2080",
 "industry": "Beverages"
 },
-"KR": {
-"name": "KROGER CO",
-"sector": "Consumer Cyclical",
-"sic": "5411",
-"industry": "Retail-Grocery Stores"
-},
 "LCID": {
 "name": "Lucid Group, Inc.",
 "sector": "Industrials",
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
-},
-"LITE": {
-"name": "Lumentum Holdings Inc.",
-"sector": "Technology",
-"sic": "3669",
-"industry": "Communications Equipment, NEC"
 },
 "LLY": {
 "name": "ELI LILLY & Co",
@@ -514,12 +484,6 @@
 "sector": "Industrials",
 "sic": "3559",
 "industry": "Special Industry Machinery, NEC"
-},
-"LYB": {
-"name": "LyondellBasell Industries N.V.",
-"sector": "Basic Materials",
-"sic": "2860",
-"industry": "Industrial Organic Chemicals"
 },
 "MA": {
 "name": "Mastercard Inc",
@@ -605,23 +569,11 @@
 "sic": "3021",
 "industry": "Rubber & Plastics Footwear"
 },
-"NOW": {
-"name": "ServiceNow, Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
 "NVDA": {
 "name": "NVIDIA CORP",
 "sector": "Technology",
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
-},
-"O": {
-"name": "REALTY INCOME CORP",
-"sector": "Financial Services",
-"sic": "6798",
-"industry": "Real Estate Investment Trusts"
 },
 "ORCL": {
 "name": "ORACLE CORP",
@@ -707,6 +659,12 @@
 "sic": "3711",
 "industry": "Motor Vehicles & Passenger Car Bodies"
 },
+"ROK": {
+"name": "ROCKWELL AUTOMATION, INC",
+"sector": "Industrials",
+"sic": "3829",
+"industry": "Measuring & Controlling Devices, NEC"
+},
 "SHOP": {
 "name": "SHOPIFY INC.",
 "sector": "Technology",
@@ -743,6 +701,12 @@
 "sic": "6199",
 "industry": "Finance Services"
 },
+"SPCX": {
+"name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+"sector": "Technology",
+"sic": "7370",
+"industry": "Services-Computer Programming, Data Processing, Etc."
+},
 "SPY": {
 "name": "SPDR S&P 500 ETF TRUST",
 "sector": null,
@@ -754,6 +718,12 @@
 "sector": "Healthcare",
 "sic": "8011",
 "industry": "Services-Offices & Clinics of  Doctors of  Medicine"
+},
+"STX": {
+"name": "Seagate Technology Holdings plc",
+"sector": "Technology",
+"sic": "3572",
+"industry": "Computer Storage Devices"
 },
 "T": {
 "name": "AT&T INC.",

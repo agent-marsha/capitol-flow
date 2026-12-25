@@ -69,6 +69,16 @@
   "chamber": "House",
   "official_full": "Debbie Dingell"
  },
+ "Hon. Dwight Evans": {
+  "bioguide": "E000296",
+  "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/E000296.jpg",
+  "state": "PA",
+  "state_name": "Pennsylvania",
+  "party": "Democrat",
+  "district": 3,
+  "chamber": "House",
+  "official_full": "Dwight Evans"
+ },
  "Hon. Ed Case": {
   "bioguide": "C001055",
   "photo": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/225x275/C001055.jpg",

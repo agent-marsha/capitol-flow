@@ -119,12 +119,6 @@
 "sic": "5531",
 "industry": "Retail-Auto & Home Supply Stores"
 },
-"BA": {
-"name": "BOEING CO",
-"sector": "Industrials",
-"sic": "3721",
-"industry": "Aircraft"
-},
 "BABA": {
 "name": "Alibaba Group Holding Ltd",
 "sector": "Industrials",
@@ -227,29 +221,29 @@
 "sic": "6531",
 "industry": "Real Estate Agents & Managers (For Others)"
 },
-"COO": {
-"name": "COOPER COMPANIES, INC.",
-"sector": "Healthcare",
-"sic": "3851",
-"industry": "Ophthalmic Goods"
-},
-"COR": {
-"name": "Cencora, Inc.",
-"sector": "Industrials",
-"sic": "5122",
-"industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries"
-},
 "COST": {
 "name": "COSTCO WHOLESALE CORP /NEW",
 "sector": "Consumer Defensive",
 "sic": "5331",
 "industry": "Retail-Variety Stores"
 },
+"CRWD": {
+"name": "CrowdStrike Holdings, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
+},
 "CSCO": {
 "name": "CISCO SYSTEMS, INC.",
 "sector": "Technology",
 "sic": "3576",
 "industry": "Computer Communications Equipment"
+},
+"CSX": {
+"name": "CSX CORP",
+"sector": "Industrials",
+"sic": "4011",
+"industry": "Railroads, Line-Haul Operating"
 },
 "CVS": {
 "name": "CVS HEALTH Corp",
@@ -262,6 +256,12 @@
 "sector": "Energy",
 "sic": "2911",
 "industry": "Petroleum Refining"
+},
+"DDOG": {
+"name": "Datadog, Inc.",
+"sector": "Technology",
+"sic": "7372",
+"industry": "Services-Prepackaged Software"
 },
 "DELL": {
 "name": "Dell Technologies Inc.",
@@ -365,6 +365,12 @@
 "sic": "3674",
 "industry": "Semiconductors & Related Devices"
 },
+"BA": {
+"name": "BOEING CO",
+"sector": "Industrials",
+"sic": "3721",
+"industry": "Aircraft"
+},
 "CCL": {
 "name": "Carnival Corp Ltd.",
 "sector": "Industrials",
@@ -379,12 +385,6 @@
 },
 "CRM": {
 "name": "Salesforce, Inc.",
-"sector": "Technology",
-"sic": "7372",
-"industry": "Services-Prepackaged Software"
-},
-"CRWD": {
-"name": "CrowdStrike Holdings, Inc.",
 "sector": "Technology",
 "sic": "7372",
 "industry": "Services-Prepackaged Software"

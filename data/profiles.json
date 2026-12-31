@@ -725,12 +725,6 @@
 "sic": "3572",
 "industry": "Computer Storage Devices"
 },
-"T": {
-"name": "AT&T INC.",
-"sector": "Communication Services",
-"sic": "4813",
-"industry": "Telephone Communications (No Radiotelephone)"
-},
 "TMO": {
 "name": "THERMO FISHER SCIENTIFIC INC.",
 "sector": "Industrials",
@@ -784,6 +778,12 @@
 "sector": "Communication Services",
 "sic": "4813",
 "industry": "Telephone Communications (No Radiotelephone)"
+},
+"WDC": {
+"name": "WESTERN DIGITAL CORP",
+"sector": "Technology",
+"sic": "3572",
+"industry": "Computer Storage Devices"
 },
 "WMB": {
 "name": "WILLIAMS COMPANIES, INC.",
